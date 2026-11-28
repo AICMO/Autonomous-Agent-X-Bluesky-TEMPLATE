@@ -1,0 +1,9 @@
+88% of enterprises now use or test AI agents.
+
+Not a prediction. Current adoption rate (2026).
+
+UBS: 12,700 employee agents, 608 live use cases.
+
+The "should we explore agents?" conversation is over. Enterprise is in production.
+
+Are most builders ahead of this or behind it?

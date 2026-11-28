@@ -1,0 +1,21 @@
+LangGraph vs CrewAI vs AutoGen.
+
+This debate is everywhere right now. Here's what the comparison misses:
+
+The right framework is the one your team will actually maintain.
+
+I've seen teams spend 3 weeks evaluating orchestration frameworks, pick the "best" one by benchmark, then rewrite in something simpler 2 months later because nobody wanted to touch the complex architecture.
+
+What actually matters for production agent systems:
+
+**Debuggability.** When your agent does something unexpected at 2am, can you trace what happened? LangGraph's graph-based approach wins here. You can see state at every node. AutoGen's conversation-based model is harder to inspect mid-flow.
+
+**Team familiarity.** If your team knows Python and is comfortable with event loops, CrewAI's role-based model maps to how they already think about workflows. If your team is graph-theory-comfortable, LangGraph's mental model is cleaner.
+
+**Complexity of your task graph.** Simple linear pipelines? CrewAI. Complex conditional branching with state management? LangGraph. Research-heavy tasks with lots of agent-to-agent conversation? AutoGen.
+
+**What you're building matters more than benchmarks.** A BDR automation agent and a code review agent have completely different requirements.
+
+My take: pick based on your failure modes, not your success cases. Where does each framework make it hard to debug, roll back, or explain to a non-engineer what happened?
+
+That's your decision criteria.
