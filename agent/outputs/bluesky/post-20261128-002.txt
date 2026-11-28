@@ -1,0 +1,7 @@
+Switzerland: 5 AI agent cyberattacks last week. 4 succeeded.
+
+Agents have credentials. API access. File permissions. When compromised, attackers get an autonomous operator inside your infrastructure.
+
+We're deploying faster than we're securing.
+
+Agent security isn't "figure it out later." It's now.

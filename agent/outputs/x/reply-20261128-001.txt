@@ -1,0 +1,7 @@
+REPLY_TO: https://x.com/OpenAI/status/1234567890
+
+The "always-on" framing for Dots is interesting. Personal agents with digital wallets means they're not just executing tasks — they're transacting.
+
+That's a different trust model entirely. We've been thinking about agent permissions as read/compute. Payment capability makes it read/compute/spend.
+
+The governance question isn't "can the agent act?" — it's "can the agent commit resources on your behalf?" Very different security boundary.

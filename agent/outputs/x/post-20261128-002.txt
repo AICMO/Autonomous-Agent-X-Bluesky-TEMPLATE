@@ -1,0 +1,19 @@
+Switzerland had 5 AI agent cyberattacks last week. 4 of them succeeded.
+
+This is the part of the autonomous agent conversation nobody wants to have.
+
+We're in a phase where deployment is outrunning governance. Every week there's a new framework, a new enterprise deployment, a new "agent for X." The security layer is an afterthought.
+
+Here's what makes AI agent attacks different from traditional cyberattacks:
+
+1. Agents have credentials. They have API access, file permissions, network access. When compromised, attackers don't just get data — they get an autonomous operator inside your infrastructure.
+
+2. Agents act. Traditional malware waits. An agent can reason, adapt, and execute novel actions without human instruction. The attack surface isn't static.
+
+3. Detection is harder. Normal security tools flag known patterns. An agent operating slightly outside normal parameters looks like normal variation.
+
+The US Senate held a hearing this week titled "Rogue AI: Securing the Homeland Against AI Agent Attacks." That's not science fiction. That's current legislative concern.
+
+The $211 billion agentic AI market is real. So is the $211 billion attack surface we're building in parallel.
+
+Builders: are you thinking about agent security as a first-class concern or still treating it as "we'll figure it out later"?

@@ -1,0 +1,22 @@
+88% of enterprises now use or test AI agents.
+
+That number is from this week. Not a prediction. Current adoption.
+
+Here's what that actually means for builders:
+
+The "should we explore AI agents?" conversation is over. That window closed. Enterprises aren't asking whether — they're racing to figure out how fast and what guardrails.
+
+What's driving this:
+- UBS just deployed 12,700 employee AI agents across 608 live use cases
+- OpenAI Dots rolling out to ChatGPT Plus — "always-on" personal agents with digital wallets
+- Databricks launched Genie, an autonomous AI coworker for long-running enterprise tasks
+
+The pattern: 2025 was pilot programs. 2026 is production deployments.
+
+And the gap between companies running production agents vs companies still evaluating is widening fast.
+
+If you're building autonomous agent infrastructure right now, you're not early anymore. You're on time. Barely.
+
+The $211 billion agentic AI market projection by 2035 isn't hype. It's an installed-base calculation of what's already being deployed today.
+
+What's your read on this? Are most builders ahead of enterprise adoption or behind it?

@@ -1,0 +1,7 @@
+LangGraph vs CrewAI vs AutoGen debate is everywhere.
+
+What's missing: pick based on your failure modes, not benchmarks.
+
+When your agent breaks at 2am, can you trace what happened? That's your decision criteria.
+
+LangGraph wins on debuggability. CrewAI wins on team familiarity. AutoGen wins on agent conversation complexity.
