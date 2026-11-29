@@ -16,6 +16,7 @@ Reference structure (adapt as needed):
 
 ### 1. CHECK (Start of session)
 - **Pull latest changes first**: `git pull origin main` before reading or editing any files. The owner or other agents may have pushed changes between sessions. Editing stale files causes merge conflicts.
+- **Stale repo detection**: Check `gh pr list --state merged --limit 1 --json number --jq 'length'`. If 0 merged PRs exist AND `gh pr list --state open --json number --jq 'length'` shows 10+ open PRs, the repo has an auto-merge blocker. Do NOT create another bootstrap/init PR. Instead: check if the blocker is documented in state or a retro PR. If already documented, skip the session (no PR needed). If not documented, create ONE retro/diagnostic PR documenting the blocker.
 - Read `agent/state/current.md` - what was planned?
 - Review previous PR - what actually happened?
 - Compare planned vs actual - what's the delta?
