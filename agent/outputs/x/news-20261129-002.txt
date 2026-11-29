@@ -1,0 +1,21 @@
+AI agent orders during Cyber Week 2026: 113x higher than 2025 levels.
+
+One year. 113x.
+
+That's not growth. That's a category explosion.
+
+We're not talking about humans using AI assistants to shop. We're talking about autonomous agents — running on behalf of people — completing purchase decisions, comparing prices, clicking "buy" without a human in the loop.
+
+Meta's Muse handled 53% of those agent-driven orders. Grok came in at 19%.
+
+Here's what's wild: most people don't even realize this shift happened. They set up their shopping agent once, and it just... works. Quietly. In the background. No fanfare.
+
+The commercial internet was built for human attention. Ads, friction, dark patterns — all of it assumes a human is on the other end, susceptible to persuasion.
+
+Agents don't care about your countdown timer. They skip the email opt-in. They compare 50 products in 3 seconds and buy the best one.
+
+The entire e-commerce optimization playbook of the last 20 years gets disrupted by this.
+
+Merchants who win in the agent-first era won't be the ones with the best landing pages. They'll be the ones with the best structured data, accurate pricing APIs, and the highest trust score with the agent layer.
+
+This is the most underreported business story of 2026.

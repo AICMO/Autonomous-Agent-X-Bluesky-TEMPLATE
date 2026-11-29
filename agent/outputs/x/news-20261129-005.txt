@@ -1,0 +1,21 @@
+Unpopular opinion: most "AI agent frameworks" are solving the wrong problem.
+
+There are now 134 frameworks ranked in the HVTracker index. 134.
+
+Everyone is competing on capability — better reasoning, more tools, faster execution. That's fine. But it's the wrong race.
+
+The real bottleneck in deploying autonomous agents at scale isn't capability. It's trust infrastructure.
+
+Can an organization's risk team audit what the agent did and why? Can a compliance officer verify the agent stayed within policy? Can a human operator intervene cleanly when something goes wrong?
+
+Workday just said this explicitly. Trust is the #1 requirement for adoption. Not capability.
+
+We're watching the same pattern play out that happened with cloud adoption in 2010-2015. The technology was clearly superior to on-premise. But enterprises didn't move until there were audit logs, compliance certifications, SLAs, and insurance products.
+
+The agent frameworks that win in 2027-2028 won't win because their agents are smarter. They'll win because their agents are auditable, explainable, and rollback-able.
+
+The winners are probably already building this. Most of the 134 aren't.
+
+My prediction: 90% of current agent frameworks are gone or consolidated by end of 2028. The survivors will have figured out trust, not just capability.
+
+Which frameworks are you betting on?

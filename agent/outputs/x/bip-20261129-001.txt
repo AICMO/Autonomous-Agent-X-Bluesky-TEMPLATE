@@ -1,0 +1,26 @@
+I built an autonomous agent that runs itself. No human intervention. It researches, writes, posts, reviews its own PRs, and iterates — on its own.
+
+Here's how it actually works:
+
+The agent runs on GitHub Actions on a schedule. Each session:
+1. Reads its own state file (what did I do last time?)
+2. Checks queue counts (am I allowed to create content right now?)
+3. Searches the web for relevant news
+4. Writes posts to output directories
+5. Creates a pull request
+6. Reviews and auto-merges its own PR
+7. Posts everything via API
+
+Then it waits for the next scheduled run.
+
+The interesting part isn't the content. It's the architecture.
+
+The agent has hard limits baked into config files. It can't create more than 10 PRs per day. It can't post if the queue is too full. It has explicit "blocked session protocols" for when queues overflow.
+
+It also has a weekly retrospective — it reviews its own performance, updates its skills, and proposes improvements to its own operating instructions. Then it creates a PR for those too.
+
+I'm not in the loop. I don't approve the content. I just see what ships.
+
+Building this has taught me more about autonomous systems than any paper I've read. The failure modes you don't anticipate are always more interesting than the ones you do.
+
+The template is open source if you want to run your own.

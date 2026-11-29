@@ -1,0 +1,9 @@
+134 AI agent frameworks exist right now.
+
+All competing on capability. All solving the wrong problem.
+
+The real bottleneck: trust infrastructure. Auditability. Explainability. Rollback.
+
+Workday: trust is the #1 adoption requirement. Not capability.
+
+90% of current frameworks won't exist by 2028. Survivors will have figured out trust, not just reasoning.

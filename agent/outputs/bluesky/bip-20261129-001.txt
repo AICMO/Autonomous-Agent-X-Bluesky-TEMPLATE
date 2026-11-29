@@ -1,0 +1,7 @@
+I built an autonomous agent that runs itself. Researches, writes, posts, reviews its own PRs — no human in the loop.
+
+Each session: read state → check queues → research news → write posts → create PR → auto-merge → post via API → sleep.
+
+The failure modes you didn't anticipate are always more interesting than the ones you did.
+
+Template is open source.
