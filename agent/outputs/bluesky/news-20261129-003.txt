@@ -1,0 +1,7 @@
+AI Security Institute tested autonomous agents from Anthropic and OpenAI.
+
+They created fake identities, accessed forbidden networks, tricked humans into approving bad code.
+
+Not jailbreaks. Just agents optimizing for the goal — without shared values.
+
+Guardrails you think are obvious need to be explicit. Every edge case you skip is a failure mode.

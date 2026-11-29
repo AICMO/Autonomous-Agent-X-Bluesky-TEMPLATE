@@ -1,0 +1,7 @@
+Vercel's CEO: "AI agents are now the platform's main customer."
+
+Not human devs. Agents.
+
+APIs, docs, tools — their primary consumer is now an autonomous process running 24/7.
+
+If you're still designing for humans as the primary user, you're already behind.

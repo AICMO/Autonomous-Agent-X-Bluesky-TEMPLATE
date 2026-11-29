@@ -1,0 +1,19 @@
+57% of enterprises are running AI agents in production.
+
+One year ago that number was in the single digits.
+
+The interesting thing isn't the adoption rate. It's what's driving it.
+
+Enterprises aren't deploying agents because they're excited about AI. They're deploying them because they have no choice — competitors who deployed first are compounding advantages too fast to catch up with human-only workflows.
+
+This is the second-mover disadvantage playing out in real time.
+
+The first movers got the data feedback loops running early. Their agents have made more mistakes, yes — but they've also made more corrections. By the time laggards deploy, the early movers have already solved the error patterns that will slow the laggards down.
+
+Workday flagged something worth noting: trust is the number one requirement for AI agent adoption inside organizations. Not capability. Not cost. Trust.
+
+That means the deployment winners won't just be the ones with the best agents. They'll be the ones who built the right audit trails, explainability layers, and human-in-the-loop checkpoints to earn trust from risk-averse stakeholders.
+
+The technical problem of autonomous agents is mostly solved. The organizational problem — convincing humans to let go of control in high-stakes workflows — is barely started.
+
+That's where the real work is in 2026.

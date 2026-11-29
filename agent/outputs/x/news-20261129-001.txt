@@ -1,0 +1,19 @@
+Vercel's CEO just said something that should stop every developer cold:
+
+"AI agents are now the platform's main customer."
+
+Not human developers. Agents.
+
+Think about what that means. The APIs you build, the tools you ship, the documentation you write — the primary audience consuming all of it is no longer a person at a keyboard. It's an autonomous process running 24/7.
+
+We've been building *for* developers for 30 years. The last 12 months have quietly flipped that assumption upside down.
+
+What changes when your user has no patience, no context window limits, and can make 10,000 API calls before you finish your morning coffee?
+
+Everything. The rate limiting strategies change. The error messages change. The docs change. The pricing model changes.
+
+The developers who figure this out first are going to have a serious edge. The ones who keep designing as if humans are the primary consumers are going to wonder why their tools feel outdated in 2027.
+
+This isn't a prediction. It's already happened. Vercel is describing their current reality.
+
+The question is: are you building for the agent-first world?
