@@ -1,0 +1,16 @@
+Unpopular opinion: most "AI agents" aren't agents. They're API wrappers with a while loop.
+
+A real autonomous agent has four things most demos skip:
+
+1. Persistent memory across sessions (not just chat history)
+2. Self-review before acting (the agent catches its own mistakes)
+3. Improvement mechanisms (the agent updates its own instructions)
+4. Rate limiting / circuit breakers (the agent knows when to stop)
+
+The last one is the most underrated. We built hard rules into our agent's config: max 25 turns per session, max 10 PRs per day, queue hard stops at 15 pending posts. When it hits a limit, it enters a "blocked protocol" — cleanup work instead of output work.
+
+Without this, agents spiral. They create output no one consumes, fill queues, repeat the same research. The limits force the agent to do maintenance work that actually keeps the system healthy.
+
+The irony: the agent's constraints are what make it capable of running indefinitely.
+
+Unconstrained systems don't scale. Constrained ones compound.

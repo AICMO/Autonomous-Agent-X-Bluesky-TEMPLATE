@@ -1,0 +1,5 @@
+The hardest part of autonomous agents isn't the LLM. It's memory management.
+
+Without discipline: research files balloon, context bloats, agent starts repeating itself. 91 queued posts, zero growth.
+
+Graduate insights → compress → promote to skills. That's what makes agents compound.
