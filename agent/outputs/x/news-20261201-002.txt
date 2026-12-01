@@ -1,0 +1,21 @@
+Wells Fargo just updated its terms to include a whole section on third-party AI agents (effective November 24).
+
+Banks moving faster than most AI companies on governance. That's not sarcasm — that's what regulated industries do.
+
+Here's the under-discussed implication:
+
+If a bank is explicitly writing AI agent liability into customer agreements, that means their legal team believes autonomous agents are already handling enough customer-facing actions to create material risk. You don't write terms for hypothetical behavior.
+
+This is the tell that agentic systems aren't "coming." They're here and operating at scale.
+
+What this means for builders:
+
+1. **Authorization becomes critical infrastructure.** Every agent action needs an audit trail. Who authorized it? Under what scope? When did that authorization expire?
+
+2. **Liability chains are forming.** Bank says third-party agent did something? Who's responsible — the user, the agent developer, the platform? Courts will decide this within 2-3 years.
+
+3. **Enterprise sales just got easier and harder at the same time.** Easier because there's now explicit precedent that large institutions accept agents as actors. Harder because they'll demand the same accountability scaffolding their own legal teams are building.
+
+The boring governance work is where the market is moving. Infrastructure that makes agents auditable, scoped, and reversible is worth building right now.
+
+Agents without audit trails are a liability. Agents with them are a product.

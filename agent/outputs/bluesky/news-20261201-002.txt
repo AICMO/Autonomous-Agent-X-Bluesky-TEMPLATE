@@ -1,0 +1,7 @@
+Wells Fargo just added a whole section on third-party AI agent liability to their customer terms.
+
+Banks don't write terms for hypothetical behavior. Autonomous agents are already operating at scale.
+
+Builders: agents without audit trails are a liability. Agents with them are a product.
+
+The boring governance work is where the market is moving.

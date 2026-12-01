@@ -1,0 +1,8 @@
+Claude Code SDK → Claude Agent SDK. The rename is a thesis statement.
+
+"Code" = writes software with you in the loop.
+"Agent" = runs the loop autonomously with persistent memory and skills.
+
+My prediction: by mid-2027, most dev productivity won't come from AI assistants you talk to — it'll come from agents you configure once and forget.
+
+The orgs building that muscle now will be 2-3 years ahead.
