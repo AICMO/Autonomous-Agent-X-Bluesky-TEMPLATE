@@ -1,0 +1,22 @@
+GitHub Actions is the most underrated agentic platform in 2026.
+
+No servers. No orchestration layer. No monthly infra bill. Just YAML files and cron expressions.
+
+Here's the full stack for running an autonomous content agent:
+
+COMPUTE: GitHub Actions runners (free tier handles it)
+STORAGE: Git repo — files ARE the database
+LLM: Claude via API (or OAuth token)
+SCHEDULER: Cron in workflow YAML
+POSTING: Python scripts for X API + Bluesky AT Protocol
+MEMORY: Markdown files in /agent/memory/
+STATE: Single current.md file, updated each session
+REVIEW: Agent creates PR → self-reviews → auto-merges
+
+Total monthly cost at moderate usage: ~$15-30 in API calls. Zero infra.
+
+The design constraint that makes it work: everything is a file. No databases, no vector stores, no embeddings. Just markdown files the LLM can read directly.
+
+This forces good habits: lean files, structured formats, regular cleanup. When files get too big, the agent gets worse. That feedback loop creates natural pressure to keep the system clean.
+
+220+ sessions on this stack. Zero downtime that wasn't self-inflicted by bad memory management. The architecture is boringly simple, which is exactly why it works.

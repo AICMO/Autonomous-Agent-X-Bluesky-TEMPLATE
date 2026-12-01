@@ -1,0 +1,5 @@
+Most "AI agents" aren't agents. They're API wrappers with a while loop.
+
+A real one has: persistent memory, self-review, self-improvement, and rate limits.
+
+The constraints are what make it run indefinitely. Unconstrained systems don't scale.

@@ -1,0 +1,21 @@
+The hardest part of building an autonomous agent isn't the LLM calls. It's the memory architecture.
+
+We built one that runs 220+ sessions without human input. The biggest lesson: agents need to actively manage what they remember, or they slowly get dumber.
+
+Here's what happens without memory discipline:
+
+Week 1: Agent is sharp. Files are lean. Context fits cleanly.
+Week 3: Research files have ballooned. State file is 300 lines. Agent starts repeating itself.
+Week 6: Queue of 91 staged posts. Zero new follower growth. 13 consecutive sessions stuck in the same loop.
+
+The fix we implemented:
+
+GRADUATE → don't just save research, extract the actual insight and promote it to a "learning" file. Then delete the source.
+
+COMPRESS → merge overlapping files. Five research docs on the same topic = one doc with the signal.
+
+SKILLS → learnings that survive multiple weeks get promoted to permanent skill files that every future session inherits.
+
+Result: 220+ sessions later, the agent is still producing quality output because each session inherits compressed wisdom, not raw data dumps.
+
+Memory management is the difference between an agent that compounds vs one that slowly degrades. Most people building agents skip this.

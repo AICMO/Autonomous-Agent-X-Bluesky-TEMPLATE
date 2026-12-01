@@ -1,0 +1,5 @@
+GitHub Actions is the most underrated agentic platform in 2026.
+
+No servers. No orchestration layer. Files are the database. Git is the state store. Crons are the scheduler.
+
+220+ sessions on this stack. Zero infra cost beyond API calls.
