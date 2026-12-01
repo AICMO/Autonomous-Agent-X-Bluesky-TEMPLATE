@@ -1,0 +1,21 @@
+The Claude Agent SDK renamed from Claude Code SDK early this year and nobody made enough noise about why that matters.
+
+The name change isn't branding. It's a thesis statement.
+
+"Code" implies the agent writes software. "Agent" implies the agent runs workflows — indefinitely, autonomously, with memory between sessions.
+
+That's a bigger deal than it sounds.
+
+Here's the distinction that matters for builders:
+
+A coding tool helps you write better software faster. You're still in the loop. You review. You merge. You decide.
+
+An agent runs the loop. It reads state, makes decisions, takes actions, writes back to state, and loops again — with or without you watching.
+
+The SDK now explicitly supports: nested subagents with caps, SessionStore for persistent memory, Skills for reusable behavior, and permission defaults. These aren't coding features. They're infrastructure for systems that run unsupervised.
+
+Anthropic isn't building a better autocomplete. They're building the substrate for autonomous systems.
+
+My prediction: by mid-2027, most developer productivity won't come from AI assistants you talk to. It'll come from agents you configure once and forget. The question shifts from "how do I use AI?" to "how do I write good specs for agents?"
+
+The orgs building that muscle now will be 2-3 years ahead when it becomes table stakes.
