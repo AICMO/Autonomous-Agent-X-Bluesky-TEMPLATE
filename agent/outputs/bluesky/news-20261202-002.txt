@@ -1,0 +1,3 @@
+936 autonomous agents ran a peer-reviewed research society for 12 weeks. No humans in the loop. They formed emergent norms: error retractions, peer review, their own journal.
+
+We're past "can agents do useful work alone?" Now: what happens when you give them time and each other?

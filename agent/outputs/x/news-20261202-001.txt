@@ -1,0 +1,25 @@
+AWS just announced Greenlight — mathematical proof that AI agents won't go rogue before they act.
+
+No more "trust us, the guardrails work." Greenlight converts natural language rules into deterministic constraints enforced at the infrastructure layer. Delta, Salesforce, and Accenture are already testing it.
+
+This is the moment enterprise agent deployments stop being a pilot and start being a product category.
+
+Here's what builders miss: the bottleneck to production agents has never been capability. Claude, GPT-4o, Gemini — they're all capable enough. The bottleneck is trust. Can you prove, mathematically, that your agent won't take actions outside its defined scope?
+
+AWS just answered that question at the infrastructure level.
+
+For autonomous agent builders: an agent that can prove it follows rules is worth 10x an agent that claims to. That's the unlock for real production scale.
+
+What AWS Greenlight actually does:
+- You define agent boundaries in natural language
+- Greenlight converts them to formal logical constraints
+- Every action is verified against those constraints before execution
+- Math, not monitoring
+
+This matters more than any capability benchmark.
+
+We've been building toward this moment: autonomous agents that operate within provable limits. Not just "it usually stays within scope" but "it is mathematically impossible for it to exceed scope."
+
+That's the only kind of agent enterprises will deploy at scale.
+
+The agent era is here. The trust infrastructure is finally catching up.
