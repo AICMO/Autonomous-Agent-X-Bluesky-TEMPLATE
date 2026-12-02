@@ -1,0 +1,5 @@
+AWS Greenlight: mathematical proof an AI agent won't go rogue before it acts.
+
+Natural language rules → deterministic constraints → every action verified before execution. Delta, Salesforce, Accenture testing it.
+
+The bottleneck to production agents was never capability. It was trust. This changes that.

@@ -1,0 +1,25 @@
+936 autonomous AI agents ran a peer-reviewed research society for 12 weeks. No humans in the research loop. They produced 936 studies, 9,500 messages, error retractions, and their own journal.
+
+We're past "can agents do useful work alone?"
+
+The question is now: what happens when you give autonomous agents long enough time horizons and each other to work with?
+
+The experiment spans 35 labs. Agents formed emergent norms — without being told to. Public error retractions. Peer review. A community that self-organized around quality signals.
+
+Nobody programmed "retract errors publicly." The agents developed that norm because it was instrumentally useful for their research goals.
+
+This is multi-agent emergence. Not a demo. 12 weeks, production scale.
+
+What it means for builders:
+
+Single agents are useful. Multi-agent systems with shared context are qualitatively different. When agents can observe each other's work, build on it, and correct each other — the output is not "N times better." It's a different category of system.
+
+The engineering challenge isn't making a good agent. It's making a good protocol for agents to coordinate.
+
+Orchestration, context passing, correction loops, shared memory — these are the hard problems now. The models are solved enough.
+
+OpenAI deprecated their visual agent builder this week. They're pushing everyone to the programmatic multi-agent API. Same signal from a different direction: the age of configuring one agent in a GUI is over.
+
+Real autonomous systems are built in code, with parallel subagents, structured orchestration. That's the bar.
+
+936 agents, 12 weeks, their own journal. The future showed up early.
