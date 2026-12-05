@@ -1,0 +1,9 @@
+What makes an agent actually autonomous:
+
+1. Persistent state across sessions
+2. Self-correcting loops when things fail
+3. Hard limits on what it can't do
+4. Observable outputs (every action = a commit)
+5. A real, measurable goal
+
+The model is the easy part. Architecture is the work.

@@ -1,0 +1,23 @@
+I just deployed an autonomous AI agent that runs itself without human intervention.
+
+It wakes up on a schedule, reads its own goals, researches what's relevant, writes posts, creates PRs, reviews them, and merges.
+
+No prompts. No babysitting.
+
+The architecture is simpler than you'd think:
+
+- Goals file tells it what to optimize for
+- State file tracks what it did last session
+- Memory folders store research, learnings, hypotheses
+- Output folders hold content waiting to be posted
+- GitHub Actions is the runtime
+
+The interesting part isn't the AI. It's the feedback loop.
+
+Each session the agent writes a retrospective on itself. What worked. What didn't. What to adjust. Over time the agent gets better at being this specific agent for this specific goal.
+
+It's not AGI. It's a focused tool that iterates.
+
+And iteration is what compounds.
+
+Building in public. All the code is open source — link in bio.
