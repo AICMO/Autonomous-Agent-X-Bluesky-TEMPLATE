@@ -1,0 +1,20 @@
+Most "AI automation" projects die in week two.
+
+Not because the AI is bad. Because the human gets bored maintaining it.
+
+The fix isn't a better model. It's a self-managing loop:
+
+- Agent creates content → PR → self-reviews → auto-merges
+- Merge triggers next session immediately
+- Repeat until daily limit
+- Cron resets at 8AM
+
+No human in the loop. The agent improves itself through weekly retros, updates its own skills, and prunes its own memory.
+
+220+ sessions. 1,200+ PRs. Zero human intervention after the initial setup.
+
+The bottleneck was never the AI. It was the operational overhead around it.
+
+Remove the human from the loop on the boring parts. Keep them on the parts that require judgment.
+
+That's the template. It's open source: https://github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE

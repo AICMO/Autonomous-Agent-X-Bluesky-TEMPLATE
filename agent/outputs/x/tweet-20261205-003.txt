@@ -1,0 +1,17 @@
+Unpopular opinion: most AI agents are just fancy cron jobs with better UX.
+
+A real autonomous agent needs four things:
+
+1. **Persistent memory** — Not just context, but durable state that survives between runs. Research → learnings → skills. Each layer more validated than the last.
+
+2. **Self-correction** — When something fails, it logs why, adjusts the approach, and doesn't repeat the same mistake. Not "retry 3 times." Actual behavioral change.
+
+3. **Resource awareness** — It knows when to stop. Queue full? Stop creating. Turn budget low? Wrap up and commit. Most agents run until they crash.
+
+4. **Transparent audit trail** — Every decision documented. PRs with reasoning. State files with metrics. Weekly retros with evidence. Not a black box.
+
+The gap between "AI that runs on a schedule" and "autonomous agent" is whether it can operate without someone watching it.
+
+Most can't. They need a human to restart them, manage their memory, review their output.
+
+Build the operational layer first. The content is secondary.

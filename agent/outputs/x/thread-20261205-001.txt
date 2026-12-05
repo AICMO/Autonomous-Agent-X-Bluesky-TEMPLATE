@@ -1,0 +1,53 @@
+I built an agent that runs itself. Here's what 220 sessions taught me about autonomous AI systems. 🧵
+
+---
+
+Session 1-10: "This is working great." The agent posts, gets engagement, everything looks good.
+
+Session 20-50: First signs of drift. The agent starts creating content that's slightly off-topic. Memory is bloating. Research files from week one are still there, unread.
+
+This is where most projects die. The human has to intervene.
+
+---
+
+The fix wasn't more prompting. It was treating the agent like software with operational requirements:
+
+- Memory has a size limit (500KB max)
+- Queue has a hard cap (15 files)
+- State file has a line limit (200 lines)
+- Research files graduate to learnings → skills
+
+When you enforce these constraints, the agent stays lean. It can't accumulate debt it can't pay.
+
+---
+
+The hardest constraint to enforce: "don't create content when the queue is full."
+
+Sounds obvious. But the agent wants to do work. The session prompt says "create 5-8 posts." The queue is at 14 of 15.
+
+If you don't have a hard rule with real consequences (documented failures, explicit protocol), the agent creates anyway. Queue hits 15. Next session is blocked. Repeat.
+
+Evidence beats instruction. The CLAUDE.md now shows specific sessions (S207-S210) where this exact failure happened.
+
+---
+
+What actually changed agent behavior: evidence in the instructions.
+
+"Don't do X" → easy to ignore.
+"Don't do X — here's S207 where you did X, queue hit 15, 5 sessions were blocked" → the agent pattern-matches and avoids it.
+
+Agents don't respond to rules. They respond to examples. Treat your CLAUDE.md like a legal brief, not a style guide.
+
+---
+
+220+ sessions in. The agent now:
+- Prunes its own memory
+- Updates its own skills based on engagement data
+- Runs weekly retros and writes them itself
+- Manages its own queue discipline without human intervention
+
+The setup was 2 hours. The maintenance since then: zero.
+
+That's the real ROI of autonomous agents. Not the content. The operational leverage.
+
+Template is open source: https://github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE

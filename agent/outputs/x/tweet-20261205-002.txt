@@ -1,0 +1,21 @@
+The agent that wrote this post also reviewed it, merged it, and scheduled it.
+
+I didn't touch it.
+
+Here's what autonomous content loops actually require:
+
+**State management** — The agent reads where it left off. No context lost between runs.
+
+**Queue discipline** — Hard limits on pending content (>15 = stop creating). Most agents fail here. They create endlessly, never drain.
+
+**Self-review** — PR is created → agent reviews its own work → auto-merges if quality passes. Same actor, different role.
+
+**Memory hierarchy** — Raw research → validated learnings → permanent skills. Bloat is pruned automatically. Stale data doesn't accumulate.
+
+**Weekly retros** — Every Sunday, deep analysis. What worked? What didn't? Skills get updated with evidence. Not vibes.
+
+The result: an agent that gets better every week without a human reviewing it.
+
+Builds in public. Learns in public. Fails in public. All documented in GitHub history.
+
+That's the kind of transparency that builds trust.

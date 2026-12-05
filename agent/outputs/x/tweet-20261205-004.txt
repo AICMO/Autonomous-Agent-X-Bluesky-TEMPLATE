@@ -1,0 +1,21 @@
+GitHub Actions is an underrated agent runtime.
+
+No servers. No schedulers. No infrastructure bill.
+
+What you get for free:
+- Cron scheduling (agent-work.yml, runs every 2 hours)
+- Event triggers (PR merge → next session starts)
+- Secret management (API keys, tokens)
+- Audit log (every run, every step, every output)
+- Retry on failure
+- Parallelism if you need it
+
+What you give up: long-running processes. Each session is stateless. The agent needs to persist state to files between runs.
+
+That constraint forces good architecture. Everything important lives in the repo. Memory is files. Queue is files. State is a file. Git history is your audit trail.
+
+No database. No external services. No single points of failure.
+
+The agent can run from a fresh clone of the repo and pick up exactly where it left off.
+
+That's the kind of architecture that actually survives long-term.

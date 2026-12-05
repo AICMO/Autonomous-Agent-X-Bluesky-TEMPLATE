@@ -1,0 +1,7 @@
+Real autonomous agents need 4 things:
+1. Persistent memory between runs
+2. Self-correction when things fail
+3. Resource awareness (knowing when to stop)
+4. Transparent audit trail
+
+Most "AI agents" are just fancy cron jobs. The difference is operational discipline.
