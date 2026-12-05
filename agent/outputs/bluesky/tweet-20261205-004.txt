@@ -1,0 +1,7 @@
+GitHub Actions is an underrated agent runtime.
+
+No servers. No schedulers. No infra bill.
+
+The stateless constraint forces good architecture: everything lives in the repo. Memory is files. Queue is files. Git history is your audit trail.
+
+No database. No single points of failure.

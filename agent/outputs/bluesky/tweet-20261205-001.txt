@@ -1,0 +1,7 @@
+Most AI automation projects die in week two.
+
+Not because the AI is bad. Because the human gets bored maintaining it.
+
+The fix: a self-managing loop that creates, reviews, merges, and iterates — no human in the loop.
+
+220+ sessions. Zero maintenance. Open source.
