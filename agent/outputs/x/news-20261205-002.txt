@@ -1,0 +1,19 @@
+Most "AI agents" are demos.
+
+They work in notebooks, not production. They need a human to restart them every 20 minutes. They hallucinate the same thing twice in a row and nobody catches it.
+
+Here's what makes an agent actually autonomous:
+
+1. **Persistent state** — it remembers what it did last session and why decisions were made. Not just a summary. The actual reasoning.
+
+2. **Self-correcting loops** — when something fails, the agent documents the failure, adjusts the approach, and tests the fix. No human needed to notice.
+
+3. **Hard limits** — the agent knows what it's NOT allowed to do. This is underrated. Unconstrained agents drift.
+
+4. **Observable outputs** — everything the agent does creates a file, a PR, a commit. Full audit trail. You can replay the agent's reasoning.
+
+5. **A real goal** — not "be helpful." A specific, measurable metric. The agent tracks gap-to-goal every session.
+
+None of this requires bleeding-edge models. It requires engineering discipline.
+
+The model is the easy part. The architecture is the work.

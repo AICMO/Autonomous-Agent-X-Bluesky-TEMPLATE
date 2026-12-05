@@ -1,0 +1,7 @@
+Deployed an AI agent that runs itself. No prompts, no babysitting.
+
+Goals file → state file → memory → output → GitHub Actions runtime.
+
+The interesting part: each session it writes a retro on itself. What worked, what didn't, what to adjust.
+
+Iteration compounds.

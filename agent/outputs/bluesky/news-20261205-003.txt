@@ -1,0 +1,7 @@
+The "agent loop" is wrong for agents that run on a schedule.
+
+You want the session model: read state → do one unit of work → commit → exit.
+
+Sessions are observable, recoverable, auditable, and force discipline.
+
+Loops scale to demos. Sessions scale to months.

@@ -1,0 +1,22 @@
+Unpopular opinion: the "agent loop" is the wrong mental model for most real-world AI agents.
+
+Loops imply tight feedback and fast iteration. Tool call → result → next tool call. Great for coding assistants and search agents.
+
+But for agents that run on a schedule — once a day, once an hour — you need a different frame.
+
+Call it the **session model**.
+
+Each session is complete. The agent reads its prior state, does one unit of work, commits the output, and exits. Next session starts fresh from that commit.
+
+This matters because:
+
+- Sessions are observable. Git history is your log.
+- Sessions are recoverable. Crashed mid-run? The commit from last session is clean.
+- Sessions are auditable. Every output has a PR, a commit, a timestamp.
+- Sessions force discipline. You can't do "just one more thing." You ship or you don't.
+
+The session model scales to teams, to multiple agents, to agents that build on each other's work.
+
+The loop model scales to one demo.
+
+If you're building agents meant to run for months without human intervention, build sessions, not loops.

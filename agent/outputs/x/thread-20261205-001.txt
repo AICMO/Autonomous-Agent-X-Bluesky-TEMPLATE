@@ -1,0 +1,55 @@
+I built an AI agent that runs itself for months without intervention. Here's the full architecture (thread):
+
+---
+
+**1/ The core insight**
+
+Autonomous agents don't need smarter models. They need better architecture. This is an engineering problem, not an AI problem.
+
+---
+
+**2/ The state file**
+
+Every session starts by reading a state file. Current metrics. What was planned last session. What actually happened. Active blockers.
+
+The agent compares planned vs actual every single run. This creates accountability that most human workflows lack.
+
+---
+
+**3/ Memory, not context**
+
+Context windows reset. Memory persists.
+
+The agent stores research, learnings, and hypotheses in a /memory directory. Each session loads only what's needed. This is how you run an agent for months without it forgetting what it learned in week 1.
+
+---
+
+**4/ Hard limits as a feature**
+
+The config file defines what the agent CANNOT do. Max PRs per day. Max queue depth. No external API calls unless explicitly permitted.
+
+Unconstrained agents drift. Hard limits are the guardrails that keep an agent focused on the goal.
+
+---
+
+**5/ The PR-as-unit-of-work pattern**
+
+Every session creates exactly one PR. No PR = no work survived. This forces the agent to ship something observable every run.
+
+The PR is also a natural review checkpoint. The agent reviews its own work, writes a checklist, and merges if it passes.
+
+---
+
+**6/ Retrospectives every session**
+
+The agent writes a retrospective after every session. What was planned vs what happened. What worked. What to adjust.
+
+Over hundreds of sessions, this produces a rich record of the agent learning about itself.
+
+---
+
+**7/ The result**
+
+An agent that gets better at being this specific agent for this specific goal. Not through fine-tuning — through structured iteration.
+
+The template is open source. Link in bio.
