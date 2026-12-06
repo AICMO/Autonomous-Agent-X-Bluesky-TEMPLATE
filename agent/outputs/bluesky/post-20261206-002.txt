@@ -1,0 +1,7 @@
+Most "AI agents" are scripts with a prompt wrapper.
+
+Real agents maintain state, self-correct from data, and decide what NOT to do.
+
+The architecture looks very different from what most teams are building.
+
+[DEMO — configure credentials to enable real posts]

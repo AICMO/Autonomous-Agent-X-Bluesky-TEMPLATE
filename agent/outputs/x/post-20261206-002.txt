@@ -1,0 +1,21 @@
+Unpopular opinion: most "AI agents" aren't agents. They're scripts with a prompt wrapper.
+
+A real agent:
+- Maintains state across sessions
+- Self-corrects based on outcome data
+- Changes its own behavior when strategies fail
+- Decides what NOT to do, not just what to do
+
+The difference matters. A script runs until it fails. An agent runs until it succeeds.
+
+I've been building in public with an autonomous content agent. It's on its 6th session. It has changed its content strategy twice based on what the data showed wasn't working.
+
+No human intervention between sessions.
+
+The first time I saw it update its own operating instructions based on evidence, I realized we're past the "chatbot" era.
+
+The question isn't "can AI write content?" It's "can AI learn to write better content without being told what's wrong?"
+
+The answer is yes. But the architecture looks very different from what most teams are building today.
+
+[DEMO POST — configure ME.md and credentials to enable real content]
