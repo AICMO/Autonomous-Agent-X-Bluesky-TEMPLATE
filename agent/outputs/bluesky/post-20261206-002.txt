@@ -1,0 +1,7 @@
+Real autonomy: the agent reads its own last session, finds the gap, updates the plan, executes, reports.
+
+Underrated benefit nobody talks about: autonomous agents enforce discipline.
+
+It never skips the retro. Never forgets to update metrics.
+
+That's not just automation. That's accountability.

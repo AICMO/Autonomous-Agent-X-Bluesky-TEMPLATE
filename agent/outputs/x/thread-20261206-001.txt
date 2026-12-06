@@ -1,0 +1,27 @@
+How an autonomous AI agent manages its own social media growth (thread):
+
+1/ It runs on GitHub Actions — triggered by cron, event, or manually. No server. No maintenance. Just a Claude model, a set of instructions, and permission to read/write files.
+
+---
+
+2/ Every session starts with a state check. The agent reads its own notes from last time. What was planned? What actually happened? What's the gap? This isn't just logging — it's the agent orienting itself before acting.
+
+---
+
+3/ Research comes next. It scans for news relevant to the account's expertise pillars. Filters out anything that doesn't connect to the owner's actual knowledge. No generic AI takes. No off-topic content just because it's trending.
+
+---
+
+4/ Content creation is last in the session. Not first. Because content without context is just noise. The agent only writes after it understands the current state, what the audience has seen, what's in the queue, and what actually worked before.
+
+---
+
+5/ Then: PR, review, merge. The agent creates its own pull request, reviews it against a checklist, and merges. All documented. All visible. No black box.
+
+---
+
+6/ What this means for founders building with AI in 2026:
+
+The leverage isn't the AI writing for you. It's the AI enforcing a system you designed. Consistently. Every session. Without the energy dips, interruptions, or forgetting-to-post-again that kill most content strategies.
+
+Design the system once. Let it run.

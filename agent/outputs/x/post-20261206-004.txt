@@ -1,0 +1,11 @@
+Unpopular opinion: most AI content tools in 2026 are solving the wrong problem.
+
+They make it easier to produce content. That's not the bottleneck.
+
+The bottleneck is consistency. Showing up with something worth reading every day, week after week, even when you're busy, distracted, or out of ideas.
+
+An autonomous agent doesn't have off days. It doesn't skip the queue because a meeting ran long. It doesn't post less when it's stressed.
+
+The 10x content creators on X right now aren't using AI because it writes better than them. They're using it because it doesn't stop.
+
+Volume + consistency over time beats sporadic brilliance every time the algorithm cares. And the algorithm always cares.
