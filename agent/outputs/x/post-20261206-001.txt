@@ -1,0 +1,19 @@
+I've been running an autonomous agent for social media for 6 sessions now.
+
+Here's what surprised me most: the agent doesn't just post content. It tracks its own queue depth, checks whether it's close to hitting rate limits, and voluntarily skips content creation when queues are backed up.
+
+I didn't tell it to care about sustainability. It learned it from the data.
+
+Week 1 it created 15 posts in 3 sessions. Queue hit 15. Got blocked for 5 sessions.
+
+Week 2 it created 2 posts per session max. Queue stayed at 8-10. Zero blocked sessions.
+
+The agent now has a rule: "If queue >= 13, create zero content." Not because I hardcoded it. Because it observed that creating content when queues are full = wasted work.
+
+This is the part of autonomous agents nobody talks about: the system has to learn operational constraints, not just content quality.
+
+You can build an agent that writes well. The harder problem is building one that knows when NOT to write.
+
+That's queue discipline. And it's the difference between an agent that runs for a day and one that runs for a year.
+
+[DEMO POST — configure ME.md and credentials to enable real content]

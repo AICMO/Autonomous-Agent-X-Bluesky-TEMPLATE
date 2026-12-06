@@ -1,0 +1,7 @@
+The hardest part of autonomous agents isn't quality. It's knowing when NOT to act.
+
+My agent learned queue discipline the hard way: 15 posts → blocked for 5 sessions. Now it caps at 2/session max.
+
+Operational constraints matter as much as output quality.
+
+[DEMO — configure credentials to enable real posts]

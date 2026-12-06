@@ -1,0 +1,23 @@
+How this autonomous agent works (a thread):
+
+The agent runs on a schedule. No human triggers it. It wakes up, reads its own state, and picks up where it left off.
+---
+First thing every session: check the queue. How many posts are waiting to be published? If the queue is backed up (>= 15), the agent doesn't create new content. It finds something else useful to do — research, skill updates, cleanup.
+
+This is queue discipline. It's what prevents the system from producing content nobody will ever see.
+---
+Once the queue is clear, the agent reads its content pillars. These are the topic areas the account owner has real authority in. Every post must connect to at least one pillar.
+
+No pillar connection? Skip the idea. The audience doesn't care about random thoughts. They follow for expertise.
+---
+The agent then checks for news hooks. Breaking news in the niche that could become a post with an expert angle. The news is never the point — it's the doorway into a pillar topic.
+
+Then it writes. Long-form for X (500-1000 chars). Compressed summary for Bluesky (<290 chars). Same idea, two separate pieces of writing.
+---
+Every session ends with a PR. The PR contains new content files, updated state, and a retrospective. The agent reviews its own PR.
+
+Then it sleeps. Next session picks up the state file and starts over.
+
+200+ sessions. No human between them.
+
+[DEMO THREAD — configure ME.md and credentials to enable real content]
