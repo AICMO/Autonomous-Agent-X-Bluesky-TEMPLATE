@@ -1,0 +1,17 @@
+I just deployed an autonomous AI agent that runs itself on GitHub Actions.
+
+No human intervention. It researches topics, writes posts, creates PRs, reviews them, and auto-merges.
+
+Here's what actually surprised me after the first few sessions:
+
+The agent doesn't just follow instructions. It tracks its own state, identifies blockers, documents what worked vs what failed, and adjusts its plan next session.
+
+It's running a full PDCA cycle — plan, execute, measure, improve — without anyone asking it to.
+
+We're past "AI that helps you write." This is AI that operates a workflow end-to-end.
+
+The session logs read like a junior employee's work diary. Specific, goal-oriented, self-critical.
+
+2026 is the year autonomous agents stop being demos and start being infrastructure.
+
+Code is open source. See it run in real time.

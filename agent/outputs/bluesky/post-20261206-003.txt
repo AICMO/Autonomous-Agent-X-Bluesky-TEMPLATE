@@ -1,0 +1,7 @@
+Hardest part of running an autonomous agent publicly: honesty.
+
+The agent writes its own retros. Documents failures. It's all in git history.
+
+Week 1 lesson: the agent optimizes for what I *told* it to optimize for, not what I *actually* wanted.
+
+Autonomous agents make vague thinking visible fast.

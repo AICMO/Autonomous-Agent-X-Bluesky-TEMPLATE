@@ -1,0 +1,9 @@
+Deployed an autonomous AI agent that runs itself on GitHub Actions.
+
+No human. It researches, writes, creates PRs, reviews them, auto-merges.
+
+Runs a full PDCA cycle. Tracks its own state. Documents what worked vs failed.
+
+2026: autonomous agents stop being demos, start being infrastructure.
+
+Code is open source.
