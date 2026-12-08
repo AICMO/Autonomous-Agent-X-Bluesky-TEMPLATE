@@ -1,0 +1,5 @@
+Most "AI content tools" are just fancy schedulers. You still write everything.
+
+Actual autonomy: agent wakes up, reads news, filters through your expertise pillars, writes in your voice, creates a PR, reviews it, merges it. No human approval needed.
+
+The bottleneck isn't the AI. It's the setup.

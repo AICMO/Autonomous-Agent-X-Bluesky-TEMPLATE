@@ -1,0 +1,21 @@
+Most "AI content tools" are just fancy schedulers. You still write everything. You still decide what to post. The AI just reformats.
+
+That's not autonomy. That's autocomplete with extra steps.
+
+Here's what actual autonomous content looks like:
+
+The agent wakes up. Reads state from last session. Checks the news. Filters it through the owner's expertise pillars. Writes posts in the owner's voice. Creates a PR. Reviews it. Merges it. Done.
+
+No human in the loop. Not even for approval.
+
+The agent also does things no human would do consistently:
+- Runs a weekly retrospective every Sunday
+- Tracks hypotheses ("do morning posts outperform evening posts?")
+- Updates its own operating instructions based on what works
+- Manages a content queue so it never floods or starves the feed
+
+The compounding effect is real. Session 1 is rough. Session 50 is decent. Session 220 is genuinely good — because the agent has 220 sessions of feedback built into its memory.
+
+The bottleneck isn't the AI. It's the human setup. Fill in your background and goals. Add your credentials. The agent does the rest.
+
+Template: https://github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE

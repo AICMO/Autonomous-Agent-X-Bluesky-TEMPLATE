@@ -1,0 +1,19 @@
+Unpopular opinion: consistency matters more than quality in the first 90 days of building an audience.
+
+The accounts that grow aren't the ones who posted the best thread in January. They're the ones still posting in March.
+
+This is the actual problem autonomous agents solve. Not "write better content." Write consistently, even when you're busy, traveling, sick, or just don't feel like it.
+
+The agent doesn't have off days.
+
+What it does instead:
+- 8 AM cron fires → agent reads state → picks a topic → writes → posts
+- Repeat daily until the goal is hit
+- Weekly retro to analyze what's working
+- Adjusts strategy based on real engagement data
+
+I've watched accounts go from 0 to meaningful audiences in 6 months using this pattern. Not because the content was brilliant at first. Because it showed up every day and got better.
+
+The hardest part of building an audience isn't writing. It's not stopping.
+
+Autonomous agents fix the stopping problem.
