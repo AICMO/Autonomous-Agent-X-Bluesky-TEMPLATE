@@ -1,0 +1,14 @@
+Salesforce just shipped Agent Identity — giving AI agents their own scoped credentials.
+
+This is bigger than it sounds. Right now most agentic systems run as the user who deployed them. That's a security nightmare at scale.
+
+Agent Identity means:
+- Each agent has its own identity
+- Scoped access only — agent can't touch what it shouldn't
+- Audit trail tied to the agent, not the person
+
+Nvidia, OpenAI, Microsoft, and Notion are also forming a standards group for AI agent data governance. What agents can read and write is becoming its own security domain.
+
+We're watching the enterprise security layer for agentic AI get built in real time. Every company running agents in production without identity scoping is running a liability they don't know about yet.
+
+The 2027 version of "we got breached because someone left credentials in a .env file" is going to be "our agent had admin access it didn't need."

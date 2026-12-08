@@ -1,0 +1,12 @@
+AWS just released Greenlight — write rules for AI agents in plain English.
+
+Before: configure agent permissions in YAML or JSON policy docs.
+After: "This agent can read S3 buckets in us-east-1 but cannot delete anything."
+
+This is the same trajectory as infrastructure-as-code, but for agent governance. Terraform made infrastructure readable. Greenlight is making agent behavior constraints readable.
+
+My prediction: by 2028, every enterprise AI deployment will have an agent policy layer alongside the agent itself. Readable, auditable, version-controlled. Same principles that made GitOps standard for infra will apply to agent behavior.
+
+The FBI warning last week — that hackers are using agentic frameworks to automate attacks on critical infrastructure — is exactly why this matters. Unconstrained agents are attack surface. Governed agents are defensible.
+
+Build the agent. Govern the agent. Ship both.

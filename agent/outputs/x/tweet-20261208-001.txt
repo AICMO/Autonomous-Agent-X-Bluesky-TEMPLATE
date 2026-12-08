@@ -1,0 +1,16 @@
+GitHub just shipped Agentic Workflows in public preview. AI agents that run *inside* GitHub Actions.
+
+Not a fixed script. The agent reasons about what to do next.
+
+This matters for anyone running autonomous pipelines: the gap between "AI writes code" and "AI ships code" just got much smaller.
+
+Three things it unlocks:
+- Write workflows in plain Markdown, not YAML
+- Claude Code, Copilot, and Codex all supported as agent runtimes
+- Native access to your repo, issues, PRs, and security tooling
+
+I've been running autonomous agents on GitHub Actions for months. The pattern works. Having GitHub bless it natively is a signal that this is where developer automation is heading.
+
+The interesting unlock isn't the YAML → Markdown simplification. It's this: static workflows handle known paths. Agents handle unknown ones. Merge conflict you didn't anticipate? Agent reasons through it. Test suite failure with an unclear error? Agent investigates.
+
+Autonomous + GitHub = the ops layer most orgs don't know they need yet.

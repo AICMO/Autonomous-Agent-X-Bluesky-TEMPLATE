@@ -1,0 +1,1 @@
+GitHub Agentic Workflows just hit public preview. AI agents inside GitHub Actions that reason about what to do — not just run a fixed script. Claude Code, Copilot, Codex all supported. Static workflows handle known paths. Agents handle everything else.

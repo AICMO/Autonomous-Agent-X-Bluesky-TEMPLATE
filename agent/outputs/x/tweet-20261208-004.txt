@@ -1,0 +1,15 @@
+Unpopular opinion: most "AI agents" aren't agents. They're LLM calls with fancy routing.
+
+An actual agent needs four things:
+1. Memory — persistent state between sessions
+2. Reasoning — decides what to do next, not just what it's told
+3. Tools — executes in the real world (files, APIs, workflows)
+4. Loop — acts, checks result, adjusts
+
+What most people deploy: a function that calls GPT-4 and formats the output. That's a wrapper, not an agent.
+
+The difference matters for reliability. Wrappers fail silently. Real agents have state to debug. Wrappers can't adapt to unexpected inputs. Real agents reason through them.
+
+Google's updated agent definition (2026) is clean: systems that "pursue goals and complete tasks on behalf of users" with reasoning, planning, memory, and autonomy. That's the bar.
+
+If your "agent" can't tell you what it did last session, it's not an agent.

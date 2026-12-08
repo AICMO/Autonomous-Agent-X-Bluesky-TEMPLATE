@@ -1,0 +1,1 @@
+Most "AI agents" aren't agents. They're LLM wrappers. A real agent needs memory between sessions, reasoning about what to do next, tools to act in the world, and a feedback loop. If your agent can't tell you what it did last session, it's not an agent.
