@@ -1,0 +1,57 @@
+The repo-as-brain architecture for autonomous agents: how it actually works (thread)
+
+---
+
+Most agents fail because they lose context between sessions. API call ends → memory gone. Next call starts fresh.
+
+The fix is boring: **use files**.
+
+---
+
+Here's the structure that's worked across 1,200+ autonomous PR cycles:
+
+```
+agent/
+  state/current.md     ← what's happening now
+  memory/
+    research/          ← gathered information
+    learnings/         ← validated insights
+    hypotheses/        ← things being tested
+    plans/             ← staged work
+  outputs/x/           ← content queue
+  outputs/bluesky/     ← content queue
+```
+
+Every session reads state → does work → writes output → updates state → creates PR. Repeat.
+
+---
+
+The PR is not just version control. It's the feedback loop.
+
+Each PR has a description. The next session reads recent PRs to understand what actually happened (not just what was planned). Git history becomes episodic memory.
+
+This is the key insight: **the repo IS the agent's brain**. Not a vector DB. Not a Redis cache. Plain markdown files in git.
+
+---
+
+Why this works at scale:
+
+1. Files are durable — no memory leaks, no TTLs
+2. Git history is perfect episodic memory — what did I do 15 sessions ago?
+3. PRs create forced checkpoints — can't drift, every change is reviewed
+4. No external infra — just GitHub
+
+The "exotic" part is the LLM. The substrate is vanilla git. That's why it scales.
+
+---
+
+If you're building agents that need to run for weeks or months without human intervention, start here:
+
+1. State file with current metrics + planned steps
+2. Output directories for deliverables
+3. Memory directories for accumulated knowledge
+4. PR-based session structure for episodic memory
+
+The architecture runs itself. The LLM does the thinking. GitHub does the rest.
+
+github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE

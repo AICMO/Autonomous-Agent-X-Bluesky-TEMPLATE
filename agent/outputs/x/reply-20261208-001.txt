@@ -1,0 +1,5 @@
+REPLY_TO: https://x.com/github/status/
+
+The move from static YAML → plain English agent rules is the same shift that made Terraform popular. Infrastructure-as-code made ops legible. Agent governance-as-code will do the same for AI pipelines.
+
+The teams who get auditable agent behavior defined before regulation forces it on them are going to have a significant head start.

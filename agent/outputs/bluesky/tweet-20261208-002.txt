@@ -1,0 +1,1 @@
+Salesforce shipped Agent Identity — AI agents with their own scoped credentials, not running as the deployer. Nvidia/OpenAI/Microsoft/Notion forming a standards group for agent data governance. The enterprise security layer for agentic AI is getting built right now.

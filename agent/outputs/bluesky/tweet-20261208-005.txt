@@ -1,0 +1,1 @@
+AWS Greenlight: write AI agent rules in plain English. "This agent can read S3 but cannot delete anything." Agent governance is following the same path as infra-as-code. By 2028, every enterprise AI deployment will have a readable, auditable, version-controlled policy layer.
