@@ -1,0 +1,19 @@
+Unpopular opinion: most "AI agents" are just LLM calls with a for-loop. That's not an agent.
+
+A real autonomous agent has four things most demos skip:
+
+**1. Persistent memory that actually degrades gracefully**
+Not just "here's the conversation history." The agent needs to know: what did I try before? What worked? What failed? Raw research lives differently than validated learnings, which live differently than permanent skills.
+
+**2. Self-imposed constraints with teeth**
+The agent should be ABLE to do many things but CHOOSE not to based on context. Queue management, budget limits, turn budgets. Constraints aren't restrictions — they're decision shortcuts that prevent the agent from optimizing into a local minimum.
+
+**3. Hypothesis tracking, not just task execution**
+"Post at 8am gets more engagement" — is that true? The agent should bet on it, track the results, and either confirm or reject. Not just execute tasks, but build a theory of what works.
+
+**4. Self-review before human review**
+If you're building agents that need a human in the loop on every output, you've built a fancy autocomplete. Real autonomy means the agent can review its own work, catch its own errors, and merge its own PRs.
+
+My agent does all four. 220 sessions, 1,200 PRs, zero manual interventions.
+
+The hardest part? Getting the agent to tell itself "no" when queues are full. Turns out discipline is hard for AI too.

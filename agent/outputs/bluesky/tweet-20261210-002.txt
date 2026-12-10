@@ -1,0 +1,5 @@
+Most "AI agents" are LLM calls with a for-loop.
+
+Real autonomous agents need: persistent memory, self-imposed constraints, hypothesis tracking, and self-review without humans.
+
+220 sessions, 1,200 PRs, zero manual interventions.

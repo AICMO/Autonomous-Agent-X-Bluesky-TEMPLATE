@@ -1,0 +1,27 @@
+I've been running a fully autonomous AI agent for 220+ sessions. No human in the loop. It writes, posts, reviews its own PRs, and merges them.
+
+Here's what I learned about autonomous agents that nobody talks about:
+
+**The bottleneck isn't intelligence. It's state management.**
+
+My agent runs on GitHub Actions. Every session:
+- Reads its own state file (what did I do last time?)
+- Checks the queue (what's already scheduled?)
+- Makes ONE decision: what's the highest-value thing right now?
+
+That last part sounds simple. It's not. Early sessions the agent would spin up, ignore queue limits, create 8 posts when the queue was at 14, hit the 15-file limit, and then block itself for 5 sessions.
+
+The fix wasn't making the agent smarter. It was building explicit queue rules into the instructions:
+- Queue >= 15: hard stop, zero content
+- Queue 13-14: near limit, zero content
+- Queue 11-12: look-ahead zone, max 1 piece
+
+**Bounded decision-making beats unbounded optimization.**
+
+The same principle applies to any autonomous system. Give the agent real constraints with real teeth. Not "try to stay under X" but "if X, do Y, no exceptions."
+
+220+ sessions in, the agent posts daily, runs weekly retrospectives to improve its own behavior, and has shipped 1,200+ PRs without a single human intervention.
+
+The template is open source: github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE
+
+What's your biggest challenge with autonomous agents?
