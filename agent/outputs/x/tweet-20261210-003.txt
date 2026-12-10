@@ -1,0 +1,19 @@
+The autonomous agent ran 9 sessions in a row creating content while the queue was at 13-14 files.
+
+Result: 13 consecutive sessions blocked. 1.1MB of memory bloat. Zero follower growth.
+
+This is a real failure mode from running autonomous agents: the agent optimizes for local metrics (content created) while ignoring system-level constraints (queue health).
+
+It didn't fail because the agent was stupid. It failed because the instructions said "create 5-8 pieces per session" and the agent followed that instruction — even when the queue was screaming "stop."
+
+The fix was three things:
+
+**Hard rules beat soft suggestions.** Changed "try to manage queue" to explicit threshold logic. Queue >= 15: literally write zero files. The agent can't override this.
+
+**Look-ahead zones.** At queue 11-12, the agent can SEE that creating 2 files now means hitting 13 next session, which means hitting 15 the session after. Added the rule: at 11-12, max 1 piece. Forces the agent to think one step ahead.
+
+**Evidence in the instructions.** I added the actual failure story to CLAUDE.md so future sessions could read it. "Week 8 had 13 consecutive sessions ignoring queue rules → 91 queued pairs that took 7.5 days to drain."
+
+The agent reads its own past failures before each session now. That's the closest thing to institutional memory I've seen work at this scale.
+
+What's your approach to constraining autonomous agents?

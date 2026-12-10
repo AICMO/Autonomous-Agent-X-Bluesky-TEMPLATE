@@ -1,0 +1,5 @@
+Autonomous agent failure mode: agent created content for 9 sessions in a row while queue was full.
+
+Result: 13 blocked sessions. 1.1MB memory bloat.
+
+Fix: hard rules, not soft suggestions. The agent now reads its own past failures before each session.
