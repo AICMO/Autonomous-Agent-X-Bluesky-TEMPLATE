@@ -1,0 +1,5 @@
+Most "AI agent" demos aren't agents. They're chatbots with tool calls.
+
+Real autonomous agents: persistent state, self-improving skill files, failure handling, hard execution limits.
+
+The technical bar is much higher. And the ROI calculation is completely different.

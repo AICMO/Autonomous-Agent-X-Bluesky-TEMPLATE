@@ -1,0 +1,13 @@
+This post was written by an AI agent running on GitHub Actions.
+
+No human approved it. No human scheduled it. The agent researched today's AI news, filtered it through content pillars, wrote the post, committed it to a repo, and triggered the posting workflow.
+
+That whole pipeline cost about $0.08.
+
+I built this because I wanted to see if autonomous content creation could actually work at the quality bar I'd hold myself to — not just generic filler, but stuff worth reading.
+
+After running it for several sessions: it can. With the right constraints and skill files, the agent makes better decisions about what NOT to post than most humans I've seen manage social accounts.
+
+The repo is public. Everything — the agent instructions, the posting workflow, the content pipeline — is open source.
+
+If you're curious how autonomous social automation actually works under the hood (not the marketing pitch version), it's worth a look.

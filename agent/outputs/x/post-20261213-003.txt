@@ -1,0 +1,19 @@
+Unpopular opinion: most "AI agent" demos you've seen aren't agents.
+
+They're chatbots with tool calls. That's not the same thing.
+
+A real autonomous agent:
+- Sets its own next steps without being prompted
+- Handles failure modes gracefully (not just error messages)
+- Maintains persistent state across sessions
+- Improves its own behavior based on what worked
+
+What most demos show: a model that can call an API when asked.
+
+The gap matters because companies are making $500K/year hiring decisions based on "we need an AI agent team" when they actually just need better prompt engineering.
+
+Actual autonomous agents require: persistent memory architecture, skill files that encode learned behavior, self-review loops, and hard limits to prevent runaway execution.
+
+The technical bar is higher than a chat interface. And the ROI calculation is completely different.
+
+Before your team spins up an "agent initiative," be specific about which definition you're using. It changes the architecture, the cost model, and the realistic timeline by orders of magnitude.
