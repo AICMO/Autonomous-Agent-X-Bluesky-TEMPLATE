@@ -1,0 +1,17 @@
+34% of enterprise marketing teams are now running at least one autonomous agent in production.
+
+Six months ago it was 14%.
+
+That's not gradual adoption. That's a phase transition.
+
+Here's what most articles miss: the 34% isn't using AI to help marketers write faster. They've removed humans from the loop entirely on specific content workflows.
+
+The question isn't "should we try AI for content?" anymore. It's "which workflows can we fully automate, and which ones still need human judgment?"
+
+Based on watching this space closely: the workflows that automate well are repetitive, high-volume, format-driven. Social posts. Email sequences. Product descriptions. SEO content at scale.
+
+The workflows that still break: anything requiring genuine audience insight, real-time judgment calls, or brand voice built over years.
+
+The teams winning right now aren't replacing their content people. They're redeploying them from production work to strategy and quality control.
+
+That 30-point jump in 6 months means the laggards are about to get left behind fast.

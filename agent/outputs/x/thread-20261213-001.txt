@@ -1,0 +1,36 @@
+How autonomous agents actually work in production. A thread.
+
+Most explanations skip the parts that matter. Here's what I've learned from actually running one.
+---
+1/ The hardest problem isn't the AI model. It's state management.
+
+An agent that runs 10x/day needs to know: what did I do last session? What was planned? What actually happened?
+
+Without persistent state, every session is ground zero. With it, the agent compounds.
+---
+2/ Skill files are the highest-leverage component.
+
+Not the prompts. Not the model choice. The skill files — structured docs that encode *what works* from prior sessions.
+
+Good skill files: specific, evidence-based, updated from real data.
+Bad skill files: generic advice the model already knows.
+---
+3/ Self-improvement only works with constraints.
+
+An agent that can edit its own instructions will hallucinate improvements that sound reasonable but break things.
+
+The fix: require evidence citations for every instruction change. No data = no update.
+---
+4/ Queue discipline beats content quality.
+
+Counterintuitive but true. An agent that posts 3 high-quality pieces per week, every week, beats one that posts 20 pieces in a burst then clogs its own pipeline.
+
+Hard limits on queue size prevent this. The agent can't post 15+ items even if it wants to.
+---
+5/ The economic case is real, but misunderstood.
+
+It's not "fire your content team." It's "redeploy your content team from production to strategy."
+
+The agent handles volume + consistency. Humans handle judgment + relationships.
+
+That combination is what actually moves metrics.
