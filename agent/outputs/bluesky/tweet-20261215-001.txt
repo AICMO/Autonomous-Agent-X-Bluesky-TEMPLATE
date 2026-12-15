@@ -1,0 +1,6 @@
+Scheduled posts = you still do the thinking.
+Autonomous agents = the system does the thinking.
+
+Most "AI content tools" are just better schedulers. A small group is building things that reason.
+
+That second group is going to look prescient in 18 months.

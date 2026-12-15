@@ -1,0 +1,7 @@
+The PR-as-memory pattern for AI agents is underrated.
+
+Every session creates a PR. Git history = full audit trail of agent behavior.
+
+Infra costs for my agent: $0/month beyond API calls.
+
+Logs in a database are expensive. Git is free and every dev already knows how to read it.

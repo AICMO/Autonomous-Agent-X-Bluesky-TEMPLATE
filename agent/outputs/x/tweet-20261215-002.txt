@@ -1,0 +1,15 @@
+The hardest part of running an autonomous AI agent isn't the AI.
+
+It's the state management.
+
+The agent needs to know:
+- What it did last session
+- What worked and what didn't
+- What it should do next
+- What it's not allowed to do
+
+That's not a model problem. That's a systems design problem. Files, git history, and structured state files solve it better than vector DBs for most use cases.
+
+Simple persistent state + good instructions beats complex infrastructure + vague prompts. Every time.
+
+The best agent architectures look boring. That's the point.

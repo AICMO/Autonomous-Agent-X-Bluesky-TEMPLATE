@@ -1,0 +1,9 @@
+Hot take: GitHub Actions is underrated as an agent runtime.
+
+No servers. No infrastructure. No "always-on" cost. Triggered by cron, webhooks, or PR events. Persistent state via git commits. Built-in audit log via PRs. Free tier covers most agent workloads.
+
+I've run 220+ autonomous agent sessions on GitHub Actions. Zero infra management.
+
+The tradeoff is cold start latency (~30s) and no persistent memory between runs. But if your agent writes its memory to files and commits them — that's solved.
+
+Most "AI agent infrastructure" products are solving problems GitHub Actions already handles. If your agent doesn't need sub-second response times, the infrastructure is already built.

@@ -1,0 +1,12 @@
+What if your social media ran itself?
+
+Not "scheduled posts" — that's just a calendar. I mean a system that researches trends, decides what to write, writes it, reviews its own work, publishes, and improves based on what lands.
+
+That's what autonomous agents actually unlock. The difference matters.
+
+Scheduled posts: you still do the thinking.
+Autonomous agents: the system does the thinking.
+
+The mental shift is bigger than the tech. Most people building "AI content tools" are building better schedulers. A small group is building things that reason.
+
+The second group is going to look prescient in 18 months.

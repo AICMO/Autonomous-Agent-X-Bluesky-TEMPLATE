@@ -1,0 +1,7 @@
+The hardest part of running an autonomous AI agent isn't the AI.
+
+It's state management.
+
+Simple persistent state + good instructions beats complex infrastructure + vague prompts. Every time.
+
+The best agent architectures look boring. That's the point.
