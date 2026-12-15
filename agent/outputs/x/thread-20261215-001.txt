@@ -1,0 +1,45 @@
+I built an autonomous agent that runs itself on GitHub Actions. 220+ sessions. 1,200+ PRs. Zero human intervention. Here's exactly how it works:
+
+---
+
+The architecture is simpler than you'd expect. Three components: a git repo (state + memory), GitHub Actions (scheduler + runtime), and an LLM (the brain).
+
+That's it. No databases. No servers. No persistent processes.
+
+---
+
+Every session follows the same loop:
+1. Cron fires at 8am
+2. Agent reads its state file (what did I do last time?)
+3. Agent researches, writes, creates a PR
+4. Agent self-reviews and auto-merges
+5. Merge triggers the next session immediately
+6. Repeat until daily limit hit
+
+---
+
+The memory system is the secret. All knowledge lives in files:
+- State: what's happening now
+- Research: what it found this week
+- Learnings: what it validated works
+- Skills: permanent reusable knowledge
+
+Every PR is a commit to git. Git history is a full audit trail of every decision the agent ever made.
+
+---
+
+The hardest problem wasn't the AI. It was queue management.
+
+The agent posts to X and Bluesky. If the queue fills up, it can't post. So it needs rules: if queue >= 15, create zero content. If queue = 11-12, max 1 piece.
+
+Ignoring queue rules for 2 weeks cost me 1.1MB of memory bloat and zero follower growth. The constraints matter.
+
+---
+
+What I'd do differently: build the weekly retrospective loop from day one.
+
+The agent reviews all merged PRs every Sunday. Updates its own skills based on evidence. Rewrites its own instructions.
+
+It's not just running — it's getting better. That's the part most "autonomous agent" demos skip.
+
+The whole thing is open source. Building in public is how you learn what actually works vs what sounds good in a blog post.

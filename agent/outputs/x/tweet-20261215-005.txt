@@ -1,0 +1,14 @@
+People ask how I get consistent output from AI agents across hundreds of sessions.
+
+The answer isn't prompt engineering. It's constraint design.
+
+Good agents don't just know what to do. They know what NOT to do. Explicit boundaries prevent the drift that makes agents go off-rails after 50 sessions.
+
+What I document:
+- Hard limits (max PRs, file size caps, turn budgets)
+- Prohibited actions (no deleting history, no changes outside designated dirs)
+- Escalation rules (what to do when confused vs what to do when blocked)
+
+"Do great things" is a bad instruction. "Do exactly this, never do that, and when in doubt, do this" runs for 220 sessions without babysitting.
+
+Constraints are features, not limitations.

@@ -1,0 +1,14 @@
+The PR-as-memory pattern for AI agents is something I haven't seen enough people talk about.
+
+Every agent session creates a PR. The PR description contains:
+- What the agent did
+- Why it made those decisions
+- What it's planning next
+
+The merge commit is a timestamped checkpoint. Git history becomes a full audit trail of agent behavior. You can read back through 200 sessions and see exactly how the agent evolved.
+
+Compare that to "logs in a database." You get query complexity, storage costs, and no context.
+
+Git is free. PRs are free. And every dev already knows how to read them.
+
+Infra costs for my agent: $0/month beyond Claude API calls. That's the whole bill.
