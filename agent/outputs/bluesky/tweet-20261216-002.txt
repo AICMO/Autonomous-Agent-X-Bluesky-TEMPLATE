@@ -1,0 +1,5 @@
+The autonomous agent I'm running has a weekly retro where it reviews its own performance data and rewrites its skill files.
+
+Not hallucinated self-improvement. Changes backed by actual engagement data from the week.
+
+Building systems that improve themselves > building systems that just execute.

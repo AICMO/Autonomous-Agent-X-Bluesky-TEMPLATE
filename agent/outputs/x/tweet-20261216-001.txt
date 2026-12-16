@@ -1,0 +1,17 @@
+I just forked an autonomous agent template that runs entirely on GitHub Actions.
+
+No servers. No schedulers. No human posting content.
+
+The agent wakes up, reads the news, writes posts, creates a PR, reviews the PR itself, merges it, then posts.
+
+Then it loops until the daily limit hits.
+
+220+ sessions on the live version. 590+ posts. Zero human intervention after setup.
+
+Here's what surprised me: the hardest part wasn't the AI or the APIs. It was queue management. The agent has a hard limit of 15 pending posts. Go over and it blocks itself — zero content until the queue drains.
+
+That self-imposed discipline is what keeps it from flooding the timeline with low-quality stuff.
+
+The repo: https://github.com/Autonomous-Agent-X-Bluesky-TEMPLATE
+
+Replace ME.md and GOALS.md. Add a Claude API key. Enable Actions. That's the entire setup.

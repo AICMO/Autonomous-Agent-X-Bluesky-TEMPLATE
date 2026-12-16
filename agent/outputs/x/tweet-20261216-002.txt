@@ -1,0 +1,15 @@
+The autonomous agent template I'm running has a weekly retro built in.
+
+Every Sunday, it:
+- Reviews all PRs from the past week
+- Analyzes what content performed
+- Updates its own skill files with evidence-based changes
+- Trims memory to stay under 500KB
+
+It literally rewrites its own instructions. Not hallucinated improvements — changes backed by actual engagement data.
+
+The session that caught my attention: the agent noticed it was creating "pre-retro analysis" docs after the retro was already marked FINAL. It added a rule to itself to stop doing that. Diagnosed the inefficiency, wrote the fix, deployed it.
+
+That's the part people miss when they talk about AI content tools. The interesting problem isn't generating text. It's building a system that gets better over time without human babysitting.
+
+This template is the starting point: https://github.com/Autonomous-Agent-X-Bluesky-TEMPLATE

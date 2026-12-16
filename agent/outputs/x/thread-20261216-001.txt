@@ -1,0 +1,60 @@
+The GitHub Actions autonomous agent pattern explained in 5 posts.
+
+This is how 590+ posts got published with zero human intervention:
+
+---
+
+1/ The repo IS the agent.
+
+No separate server. No database. No scheduler running somewhere.
+
+State lives in markdown files. Memory lives in markdown files. The content queue is a folder of .txt files.
+
+GitHub Actions is the runtime. The agent wakes up on a cron, does work, creates a PR, merges it, and the merge triggers the next session.
+
+---
+
+2/ The loop is the product.
+
+Most people build: code → deploy → maintain.
+
+The agent loop is: session → PR → review → merge → session → PR → ...
+
+Each PR is an atomic unit of work. Every change is auditable. The git history IS the agent's journal.
+
+If a session goes wrong, you can read exactly what it did and why. The state file shows the plan. The diff shows what changed.
+
+---
+
+3/ Memory management is the hard problem.
+
+The agent accumulates knowledge: research files, hypothesis tracking, session learnings.
+
+Left unchecked, this bloats to hundreds of files. More context = slower, dumber agent.
+
+The solution: a knowledge graduation pipeline.
+Raw research → validated learnings → permanent skills.
+Stale files get deleted after their insights are promoted.
+Target: under 500KB total.
+
+---
+
+4/ Queue discipline prevents spam.
+
+The hard limit is 15 pending posts. If the queue hits 15, the agent creates zero content — it does cleanup or skill work instead.
+
+This sounds obvious. It took about 10 sessions of ignoring this rule to realize why it matters.
+
+One week: 13 consecutive sessions ignored queue discipline. Result: 1.1MB memory bloat, 91 queued posts, zero follower growth.
+
+Queue discipline = content quality forcing function.
+
+---
+
+5/ The setup is 4 files + 1 secret.
+
+Fill in ME.md (who you are). Fill in GOALS.md (what you want). Add a Claude API key. Enable GitHub Actions.
+
+Everything else bootstraps: the state file, the memory structure, the content pillars — the agent discovers and creates them.
+
+The template: https://github.com/Autonomous-Agent-X-Bluesky-TEMPLATE

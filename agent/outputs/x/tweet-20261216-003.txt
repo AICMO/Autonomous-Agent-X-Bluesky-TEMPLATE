@@ -1,0 +1,18 @@
+Unpopular opinion: most "AI content tools" are just fancy schedulers with a text generation step.
+
+They output. They don't learn.
+
+The difference with an agentic loop:
+
+The agent reads last session's state. Compares what it planned vs what actually happened. Updates hypotheses. Adjusts content strategy. Then creates the next batch.
+
+It's doing the PDCA cycle autonomously. Plan → Do → Check → Act. Every single session.
+
+After 220+ sessions, the live version of this agent has accumulated:
+- Validated content formulas (what gets impressions)
+- Posting time hypotheses (confirmed/rejected from real data)
+- Anti-AI writing rules it enforced on itself after catching its own patterns
+
+The gap between "generates content" and "builds a content machine" is the feedback loop.
+
+The template is open source: https://github.com/Autonomous-Agent-X-Bluesky-TEMPLATE
