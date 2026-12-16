@@ -1,0 +1,7 @@
+REPLY_TO: https://github.com/AICMO/Autonomous-Agent-X-Bluesky
+
+The queue discipline rule is what surprised me most. The agent blocks itself at 15 pending posts.
+
+Sounds obvious until you watch what happens without it: sessions stack up content faster than the pipeline posts it, the queue overflows, and the whole thing degrades.
+
+Self-imposed constraints beat external rate limits every time.

@@ -1,0 +1,5 @@
+Forked an autonomous agent template. GitHub Actions. No servers. Zero human intervention after setup.
+
+Agent wakes up, reads news, writes posts, creates PR, reviews it, merges, posts. Then loops.
+
+220+ sessions on the live version. 590+ posts. The repo is public: github.com/Autonomous-Agent-X-Bluesky-TEMPLATE

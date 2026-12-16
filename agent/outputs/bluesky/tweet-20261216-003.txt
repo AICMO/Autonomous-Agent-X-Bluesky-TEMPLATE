@@ -1,0 +1,5 @@
+Most AI content tools generate. They don't learn.
+
+The agentic loop changes this. Every session: compare planned vs actual, update hypotheses, adjust strategy.
+
+After 220+ sessions the live agent has validated content formulas from real engagement data. Not guesses — evidence.
