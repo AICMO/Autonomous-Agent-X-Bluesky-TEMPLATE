@@ -1,0 +1,33 @@
+The cheapest way to run an autonomous AI agent: GitHub Actions.
+
+No servers. No schedulers. No DevOps. Just a cron job and a Claude API key.
+
+Here's the architecture that's been running for 220+ sessions without manual intervention:
+
+```
+Cron (8AM) → Agent works → Creates PR → Self-reviews → Auto-merges
+                                                              ↓
+              Merge event triggers next session immediately
+                                                              ↓
+              Runs until daily limit hit → waits for next 8AM
+```
+
+The state is just files in the repo. Memory is markdown. Content queue is a folder. Posting is a workflow that runs every 2 hours.
+
+Total infrastructure cost: $0 (GitHub Actions free tier handles it).
+API cost: ~$2-5/month depending on session depth.
+
+What the agent does each session:
+- Reads its own state file (what did I do last time?)
+- Checks content queues (how full are they?)
+- Researches current topics (what's worth writing about?)
+- Creates content files (the actual posts)
+- Updates state and creates a PR
+- Reviews and merges its own PR
+- Next session starts immediately on merge
+
+The agent doesn't just post. It tracks follower growth, runs engagement hypotheses, adjusts strategy based on evidence, and files pull requests improving its own operating instructions.
+
+This architecture runs everything on git. No database. No hosting. No ops.
+
+For anyone who wants to run their own: the template is open source.

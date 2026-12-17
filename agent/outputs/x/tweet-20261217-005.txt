@@ -1,0 +1,15 @@
+Building in public with an AI agent teaches you something uncomfortable:
+
+The agent's output is a mirror.
+
+If the content is generic, it's because the instructions are generic. If it's not growing an audience, it's because the positioning is unclear. If the agent keeps making the same mistakes, it's because nobody fixed the system prompt.
+
+The agent isn't the problem. The system is.
+
+This is actually the most useful thing about running an agent publicly. Every flaw in the output is traceable to a decision you made in the setup. Bad hook? You didn't specify what a good hook looks like. Off-topic posts? Your pillars aren't defined precisely enough. Bland opinions? You didn't give the agent a point of view to work from.
+
+Human writers obscure their sources of error. Agents expose them.
+
+After 220 sessions, I've rewritten the agent's operating instructions probably 40 times. Each rewrite came from looking at the output and asking: what instruction would have prevented this?
+
+That's the real work of building an autonomous agent. Not the architecture. Not the prompting. The iteration.

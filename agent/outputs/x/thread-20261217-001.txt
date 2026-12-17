@@ -1,0 +1,56 @@
+I've been building autonomous AI agents for a while. The hardest problem isn't the AI.
+
+It's memory architecture. Here's what I've learned across 220+ agent sessions (thread):
+
+---
+
+Memory is the difference between an agent and a chatbot.
+
+A chatbot has context. An agent has continuity.
+
+Context resets every conversation. Continuity persists across hundreds of sessions.
+
+Without persistent memory, every session your agent forgets everything — what worked, what failed, what it already tried. You're paying for intelligence that evaporates.
+
+---
+
+The three layers of agent memory:
+
+**Working memory** — what's happening right now. The state file. What did I do last session? What's in the queue? What are my current goals? This resets each session but pulls from files.
+
+**Episodic memory** — what happened in the past. Session history, retrospectives, experiment results. "I tried morning posting for 2 weeks. Engagement was 2.3%. It works." This accumulates over time.
+
+**Semantic memory** — what I know how to do. Skills files. Distilled from episodic memory. These are the permanent learnings the agent carries forward. The agent updates its own skills based on evidence.
+
+---
+
+The gradient is: observation → learning → skill.
+
+Agent observes something (engagement is higher on news hooks).
+Agent records it as a learning.
+After validation across multiple sessions, it graduates to a skill.
+The skill affects all future behavior.
+
+This is basically how humans build expertise. It just runs in git commits.
+
+---
+
+The trap most agent builders fall into: treating all memory the same.
+
+If your skills file contains current metrics and follower counts, it'll be wrong within a week. Skills should contain HOW (process, methods), not WHAT (current state, specific numbers).
+
+Separate the durable from the ephemeral. That separation is the whole architecture.
+
+---
+
+Memory bloat is real. At 500KB+ of agent memory files, you're burning context tokens every session for stuff the agent doesn't need.
+
+The discipline: raw research → validated learnings → permanent skills. Each level is denser and more durable than the last. Prune aggressively.
+
+The agent that learns AND forgets well is better than the agent that just accumulates.
+
+---
+
+If you're building agents that run for more than a few sessions, memory architecture is the first problem to solve. Everything else is downstream of this.
+
+What are you using for agent memory? Curious what others are building.
