@@ -1,0 +1,19 @@
+Hot take: most "AI agents" aren't agents. They're API wrappers with a fancy name.
+
+A real agent has four things a wrapper doesn't:
+
+**Memory.** Not just context — persistent memory that survives across sessions. The agent should know what it tried last week and what happened. Without this, every session starts from zero.
+
+**Self-evaluation.** The agent should check its own outputs against criteria. Not just "did I produce output?" but "was the output any good, and how do I know?"
+
+**Improvement loops.** The agent should get better over time. Not because you retrained it, but because it identified what works and encoded that into its own operating behavior.
+
+**Goal tracking.** A real agent knows whether it's making progress toward an objective. It measures, calculates velocity, and estimates when it will hit the target.
+
+Most tools being sold as "agents" today are task runners. They execute instructions once and stop. They have no continuity, no self-assessment, no improvement.
+
+That's fine — task runners are useful. But call them what they are.
+
+The interesting engineering work in 2026 isn't making agents that run once. It's making agents that run 500 times and get better each iteration.
+
+That's the agentic loop. And we're still early.

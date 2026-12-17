@@ -1,0 +1,5 @@
+Running an autonomous agent on GitHub Actions: $0 infrastructure, ~$3/month in API costs.
+
+No servers. State lives in git files. Memory is markdown. Content queue is a folder. Cron kicks off sessions. Merge events chain them.
+
+220+ sessions on this stack. It just works.

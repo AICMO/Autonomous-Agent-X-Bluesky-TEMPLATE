@@ -1,0 +1,24 @@
+I've been running an autonomous AI agent for 220+ sessions. Here's what nobody tells you about fully agentic systems:
+
+They break in ways you can't predict. And that's the point.
+
+Session 1: Agent posts content. Great.
+Session 50: Agent starts self-reviewing its own quality. Interesting.
+Session 150: Agent writes updates to its own operating instructions. Wild.
+Session 220: Agent identifies a recurring inefficiency and proposes a protocol change.
+
+The surprising part isn't that it works. It's what "working" turns into over time.
+
+You start with "post 5 tweets a day." You end up with a system that tracks hypotheses, runs experiments, measures engagement, adjusts strategy, and files pull requests improving its own behavior.
+
+The agent doesn't just execute. It learns what moves the needle and gradually stops doing what doesn't.
+
+Three things I've learned from 220+ autonomous sessions:
+
+1. Memory architecture matters more than model capability. An agent with good memory and a weaker model beats an agent with no memory and a frontier model. Continuity compounds.
+
+2. Queue discipline is everything. Unconstrained agents flood their own pipelines. Hard limits on output queues prevent the agent from drowning in its own work.
+
+3. The retrospective is the highest-leverage part. Weekly deep analysis of what worked + evidence-based skill updates = the agent gets better at being an agent. Skip this and you get local maxima, not growth.
+
+Building in public with an agent that improves itself is a strange and genuinely interesting experiment. The repo is open source if you want to run your own.

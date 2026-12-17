@@ -1,0 +1,5 @@
+Building with an AI agent publicly is uncomfortable: the output is a mirror.
+
+Generic content = generic instructions. Off-topic posts = unclear pillars. Bland opinions = no point of view given.
+
+The agent isn't the problem. The system is. Iteration on instructions is the real work.

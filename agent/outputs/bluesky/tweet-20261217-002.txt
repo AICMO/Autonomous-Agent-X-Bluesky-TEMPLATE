@@ -1,0 +1,3 @@
+Most "AI agents" are API wrappers. A real agent has memory across sessions, self-evaluation, improvement loops, and goal tracking.
+
+Task runners are useful. But call them what they are. The interesting work is agents that run 500x and get better each iteration.
