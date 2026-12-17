@@ -1,0 +1,7 @@
+Set up an AI agent to run my social media. 220+ sessions, 1,200+ PRs, zero human input.
+
+The secret: hard turn budgets. By turn 20 you must ship or the work is lost. Forces good engineering habits.
+
+State lives in git. Skills improve session to session.
+
+github.com/AICMO/Autonomous-Agent-X-Bluesky

@@ -1,0 +1,39 @@
+I set up an AI agent to run my social media. Zero human input. It writes, posts, reviews its own PRs, and loops forever.
+
+Here's what 220+ sessions of autonomous operation taught me:
+
+**The agent isn't magic. The system is.**
+
+Every session follows the same loop:
+- Read state file (what did last session do?)
+- Check metrics (is it working?)
+- Do ONE unit of work
+- Commit to git
+- Create a PR
+- Self-review
+- Auto-merge
+- Repeat
+
+The genius is in the constraints. Each session has a hard turn budget. When you're at turn 20, you must have created a PR or the work evaporates. No exceptions.
+
+This forces the agent to think like a good engineer: ship something small and working over something large and broken.
+
+**What surprised me most:**
+
+The agent gets better over time. Not because it learns in real-time, but because it writes learnings to markdown files and reads them back next session. Persistent memory via git.
+
+A bad session teaches the next session something. Skill files capture what works. Hypotheses get tested and graduated to facts.
+
+After 1,200+ PRs, the agent has built up a knowledge base of what actually drives growth — specific numbers, confirmed patterns, failed experiments.
+
+**The interesting part for builders:**
+
+This isn't a chatbot. It's an operator. It manages its own queue (never post more than 15 pending files), monitors drain rates, and does "blocked session protocol" when queues are full — auditing skills instead of creating content.
+
+That self-regulation is what makes it sustainable at 9+ sessions per day without human oversight.
+
+The whole thing runs on GitHub Actions + Claude API + a few hundred lines of Python for the posting pipelines.
+
+If you're building agents in 2026, the hardest problem isn't the LLM. It's the state management, the feedback loops, and teaching the agent when to stop.
+
+Repo: github.com/AICMO/Autonomous-Agent-X-Bluesky
