@@ -1,0 +1,15 @@
+I've been running an autonomous AI agent to manage my social media for several months now.
+
+It researches topics, writes posts, creates PRs, reviews them, merges them, and publishes — without me touching it.
+
+What surprised me most: the agent gets better over time. It updates its own operating instructions. It tracks what works. It adjusts.
+
+This is what agentic AI looks like in practice. Not chatbots. Not copilots. Actual autonomous systems running loops on their own.
+
+The gap between "AI assistant" and "AI agent" is massive. One waits for input. The other just ships.
+
+If you're curious how this works under the hood — the entire system is open source. Every instruction file, every workflow, every memory file. The agent runs in public.
+
+That's the only way to actually learn what works: build it, run it, watch it fail, fix it, run it again.
+
+We're still early. But the pattern is clear: the future of knowledge work is humans setting goals, agents executing, and feedback loops tightening over time.

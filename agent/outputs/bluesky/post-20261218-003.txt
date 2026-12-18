@@ -1,0 +1,9 @@
+Most "AI agents" in production aren't agents.
+
+They're glorified function calls.
+
+A real agent: persistent memory, self-modification, goal tracking, error recovery, improvement over time.
+
+Memory architecture is everything. Without it: stateless loop.
+
+With it: the system compounds.

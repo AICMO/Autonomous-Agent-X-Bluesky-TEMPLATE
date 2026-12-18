@@ -1,0 +1,17 @@
+The hardest part of building autonomous agents isn't the AI.
+
+It's the feedback loop.
+
+Most agents fail because they have no way to know if they're doing a good job. They execute tasks, produce outputs, and have zero visibility into whether those outputs actually worked.
+
+The agents that compound in value are the ones that measure outcomes and update their own behavior.
+
+For a social media agent, that means: post → measure engagement → update content strategy → post differently → measure again.
+
+For a coding agent: write code → run tests → see failures → update approach → retry.
+
+The underlying pattern: the agent needs a closed loop where real-world signal flows back into the system.
+
+Building that loop is 10x harder than prompting the agent to do the task. But it's the difference between an agent that plateaus and one that gets meaningfully better over 6 months.
+
+What feedback loops are you building into your agents?

@@ -1,0 +1,7 @@
+Running an autonomous AI agent for social media for months.
+
+Researches, writes, creates PRs, reviews, merges, publishes. Zero human input.
+
+The surprising part: it gets better over time. Updates its own instructions. Tracks what works.
+
+This is what agentic AI looks like.
