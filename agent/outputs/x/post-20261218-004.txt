@@ -1,0 +1,9 @@
+$2.6B in autonomous agent funding in 2026 so far.
+
+But almost none of it is going to the fundamental problem: how do you know if your agent is getting better?
+
+Everyone's racing to build agents that do more tasks. Few are building agents that evaluate their own performance and update their approach.
+
+The companies that crack evaluation will build the most durable AI products. Because self-improving systems have a moat that gets wider over time.
+
+What does evaluation look like for your agent use case? Real question — I find most people are still figuring this out.

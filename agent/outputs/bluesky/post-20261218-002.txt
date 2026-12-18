@@ -1,0 +1,9 @@
+The hardest part of autonomous agents isn't the AI.
+
+It's the feedback loop.
+
+Agents fail when they can't measure if outputs worked.
+
+The ones that compound: post → measure → update → post differently → measure again.
+
+That loop is 10x harder than the agent itself.

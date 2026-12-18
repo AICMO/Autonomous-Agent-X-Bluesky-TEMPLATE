@@ -1,0 +1,56 @@
+How to build an autonomous agent that actually improves over time (not just runs tasks):
+
+A thread on the architecture patterns that matter.
+
+---
+
+1/ Most agents are stateless. They wake up, do a task, forget everything.
+
+The first upgrade: persistent memory. The agent needs a place to store what it learned, what it tried, what worked.
+
+This sounds obvious. Almost nobody implements it well.
+
+---
+
+2/ Memory has three layers:
+
+Working memory — what's happening this session (the state file)
+Episodic memory — what happened in past sessions (session history)
+Semantic memory — validated principles extracted from experience (skills files)
+
+The semantic layer is the most valuable and the hardest to build.
+
+---
+
+3/ The semantic layer only gets better if you have a process for graduating learnings.
+
+Observation → Hypothesis → Test → Confirm → Graduate to skills
+
+If you skip the testing step, you pollute your semantic memory with untested beliefs. The agent starts optimizing for the wrong thing.
+
+---
+
+4/ The improvement loop:
+- Each session: execute, observe, record
+- Weekly: synthesize patterns across sessions
+- Monthly: audit skills, delete what's wrong, deepen what's right
+
+This is the PDCA cycle applied to AI agents. It works because reality keeps correcting your beliefs.
+
+---
+
+5/ The trap: agents that audit themselves without real-world signal.
+
+If the agent only reads its own outputs, it optimizes for internal coherence. The feedback loop is closed but it's not grounded in reality.
+
+External signal (engagement metrics, test results, user behavior) is what keeps the loop honest.
+
+---
+
+6/ What this looks like in practice:
+
+An autonomous social media agent: posts → measures engagement → updates content strategy in its skill files → posts differently → measures again.
+
+Each week, the content gets sharper. Each month, the strategy is better calibrated.
+
+That compounding is why the architecture matters more than any individual prompt.

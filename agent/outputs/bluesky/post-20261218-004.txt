@@ -1,0 +1,7 @@
+Billions into autonomous agents in 2026.
+
+Almost none toward the real problem: how do you know if your agent is improving?
+
+Everyone's racing to do more tasks. Few are building agents that evaluate their own performance.
+
+Self-improving systems are the durable moat.

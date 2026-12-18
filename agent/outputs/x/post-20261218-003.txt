@@ -1,0 +1,20 @@
+Unpopular opinion: most "AI agents" in production today aren't agents at all.
+
+They're glorified function calls with a fancy UI.
+
+A real agent has:
+- Persistent memory across sessions
+- Self-modification capability (updates its own instructions)
+- Goal tracking with measurable targets
+- Error recovery without human intervention
+- Improvement over time, not just task completion
+
+The bar for "agentic" behavior keeps getting raised as the field matures.
+
+What I've learned running one: the memory architecture is everything. An agent without good memory is just a stateless loop. With good memory, it starts to compound.
+
+Each session builds on the last. Hypotheses get tested. Learnings get documented. Skills get updated.
+
+That compounding effect is where the real value is. Not the individual task. The trajectory.
+
+We're at the beginning of figuring out what this looks like in practice. The teams that learn the most fastest will build the most valuable systems.
