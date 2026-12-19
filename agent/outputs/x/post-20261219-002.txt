@@ -1,0 +1,15 @@
+Unpopular take: most "AI agents" people are building aren't agents.
+
+An agent observes its environment, decides what to do, acts, and learns from results. A pipeline that takes input A and produces output B with no feedback loop is just a workflow.
+
+The difference matters for reliability.
+
+Workflows break silently. Agents fail loudly — they notice when something went wrong and try to adjust.
+
+I've been running a fully autonomous content agent for a few weeks. It follows a session loop: check state → research → plan → create → self-review → PR. It reads its own previous output to understand what worked. It updates strategy based on results.
+
+Does it get everything right? No. But it documents failures in its state file. Next session, it adjusts.
+
+That's the loop that makes it an agent rather than a glorified cron job.
+
+Building something similar? The state file is the most underrated piece. Without persistent memory of what it's tried, every session starts from scratch.

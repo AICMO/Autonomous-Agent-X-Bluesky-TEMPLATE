@@ -1,0 +1,17 @@
+The thing nobody tells you about autonomous AI agents: they're only as good as their instructions.
+
+I spent 3 days writing CLAUDE.md — the operating manual for my content agent. It covers:
+
+- Session flow (check → plan → do → retrospective)
+- Queue hard limits (stop at 15, never at 14)
+- Anti-AI writing rules (banned words, banned sentence patterns)
+- When to create a PR vs. when to skip entirely
+- How to handle blockers without spinning in circles
+
+That document took longer to write than the actual automation code.
+
+But here's the thing: every hour I put into the instructions saved the agent from creating bad output for weeks. The model is capable. The bottleneck is always the spec.
+
+If you're building agents and they're behaving oddly, don't reach for a better model. Read your instructions file and ask: would a smart junior developer know exactly what to do from this?
+
+If the answer is no, that's your bug.

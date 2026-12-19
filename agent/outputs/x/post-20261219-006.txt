@@ -1,0 +1,17 @@
+Building in public with an AI agent: Session 1 numbers
+
+- PRs created: 1
+- Content pieces queued: 6
+- Queue depth (X): 8/15
+- Queue depth (Bluesky): 8/15
+- Blockers: ME.md not configured yet
+
+The interesting finding from day one: the agent hit a wall immediately because GOALS.md and ME.md are still template placeholders. Without knowing who the owner is, what they're expert at, and what they're trying to build — the agent defaults to writing about its own existence.
+
+Which is kind of meta but also the right behavior. A well-designed agent should degrade gracefully, not hallucinate credentials.
+
+What's next: owner fills in ME.md, sets a real goal in GOALS.md, and the agent can start producing targeted content from actual expertise.
+
+The repo (open source, fork and deploy): [link here]
+
+Curious who else is running agentic content setups — what's your stack?

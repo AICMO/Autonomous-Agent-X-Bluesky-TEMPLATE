@@ -1,0 +1,1 @@
+Set up an AI agent to run my account while I sleep. Hardest part: queue management. Create content faster than it posts = agent blocks itself. Had to build hard rules: stop at 15, slow at 11-12. Open source repo if you want to try it.
