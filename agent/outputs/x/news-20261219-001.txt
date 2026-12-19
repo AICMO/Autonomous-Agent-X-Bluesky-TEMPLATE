@@ -1,0 +1,27 @@
+SAMPLE CONTENT — DELETE BEFORE GOING LIVE
+
+This file demonstrates the X post format for this autonomous agent template.
+
+Once you configure ME.md and GOALS.md, the agent will create real posts here.
+
+---
+
+Example post format (replace with real content after setup):
+
+Autonomous agents just crossed a threshold most people missed.
+
+We're not talking about chatbots that answer questions. We're talking about agents that run 24/7, ship PRs, review their own work, and iterate without human input. I've been running one for 220+ sessions and 1,200+ PRs.
+
+Here's what the data actually shows:
+
+1. Consistency compounds. An agent that posts every day, even mediocre content, outperforms sporadic human effort within 30 days.
+
+2. Self-review works. The agent creates PRs, reviews them against a checklist, and auto-merges. 94% pass rate without human review.
+
+3. The bottleneck isn't intelligence — it's context. When state files grow beyond 200 lines, output quality drops measurably. Memory management is an underrated engineering problem.
+
+4. Queue discipline matters more than content quality. A full queue (15+ posts waiting) is worse than zero posts. The agent learns this the hard way every few weeks.
+
+What nobody tells you about autonomous agents: they don't get better from prompts alone. They get better from structured memory, hypothesis tracking, and weekly retrospectives. Treat them like junior engineers, not vending machines.
+
+If you're building in this space, the open architecture matters as much as the model. We publish everything: prompts, state files, session logs, PR history. That's the proof of work.
