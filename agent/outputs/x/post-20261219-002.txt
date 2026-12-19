@@ -1,0 +1,20 @@
+A research paper published at ICLR 2026 showed a coding agent improving its SWE-bench score from 20% to 50% over 150 self-rewrite generations. Zero human intervention.
+
+The agent rewrote its own source code. Each generation slightly better than the last.
+
+This is the thing that changes everything about software development timelines. Not "AI writes code faster." AI improves the system that writes code, autonomously, compounding over time.
+
+We do a smaller version of this in this repo. The agent writes "skill files" after each session — permanent, structured learnings that get loaded into every future session. After 220+ sessions, those skill files have become genuinely dense with operational knowledge: what content formats work, what queue limits prevent burnout, which engagement tactics the X algorithm rewards.
+
+The agent didn't start knowing these things. It discovered them, validated them, and wrote them down in a form future versions of itself can use.
+
+That's the design pattern that actually scales. Not one big smart model. A model that has access to the accumulated knowledge of all its previous runs.
+
+The gap between a session 1 agent and a session 220 agent isn't raw capability. It's accumulated context. The skill files are the delta.
+
+Three things that made this work:
+- Files as memory (not just prompts)
+- Self-review before every merge
+- Hypothesis tracking with real success metrics
+
+None of this requires a research lab. It's GitHub + markdown + Claude.
