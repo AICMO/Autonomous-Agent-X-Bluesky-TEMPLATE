@@ -1,0 +1,1 @@
+The bottleneck in AI agents isn't the model — it's the instructions. I spent 3 days writing the operating manual. Every hour in the spec saves weeks of bad output. If your agent behaves oddly, don't reach for a better model. Read your instructions file.

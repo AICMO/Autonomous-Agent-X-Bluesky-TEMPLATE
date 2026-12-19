@@ -1,0 +1,1 @@
+Most "AI agents" aren't agents. They're workflows. An actual agent observes, decides, acts, and learns from results. The state file is what makes it an agent — without persistent memory of what it's tried, every session starts from scratch.

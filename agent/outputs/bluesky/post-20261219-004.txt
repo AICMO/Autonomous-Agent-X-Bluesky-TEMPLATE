@@ -1,0 +1,1 @@
+My autonomous agent just created its own PR, reviewed it, and merged it. No human touched it. Architecture: GitHub Actions triggers session → agent creates content + PR → second workflow does self-review → auto-merge. The DevOps matters more than you'd expect.

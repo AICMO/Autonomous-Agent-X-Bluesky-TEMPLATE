@@ -1,0 +1,18 @@
+My autonomous agent just created its own PR, reviewed it, and merged it.
+
+No human touched it. The whole loop ran in GitHub Actions.
+
+Here's the architecture:
+
+1. Scheduled workflow triggers an agent session
+2. Agent reads state file → researches → creates content files → updates state
+3. Agent creates a branch, commits, pushes, opens a PR
+4. A second workflow triggers on PR open → agent self-reviews → auto-merge fires if checks pass
+
+The self-review isn't just rubber-stamping. The agent checks: did it follow queue rules? Are files correctly named? Did it update the state file? Did it leave any work-in-progress?
+
+You could argue self-review is pointless since it's the same model. I'd argue it's enforced documentation — the agent has to articulate what it did, which catches omissions.
+
+The hardest workflow bug I hit: the agent was running retros AND work sessions at the same time due to duplicate cron definitions across two workflow files. The fix was a strict rule: retro cron lives in exactly one place.
+
+Agentic workflows are mostly prompt engineering with some DevOps. The DevOps matters more than you'd expect.

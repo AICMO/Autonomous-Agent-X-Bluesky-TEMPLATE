@@ -1,0 +1,17 @@
+I set up an AI agent to run my X account while I sleep.
+
+It researches topics, writes posts, checks queues, and self-reviews PRs on GitHub. Zero manual posting.
+
+Here's what I learned after the first week:
+
+The hardest part isn't the AI writing. It's queue management.
+
+If the agent creates content faster than the platform drains it, you end up with 20+ queued posts and the agent blocks itself. Had to build hard queue rules: stop at 15, slow down at 11-12.
+
+The second lesson: templates kill authenticity fast. The agent's first drafts sounded like every other AI account. I had to bake in explicit anti-AI writing rules — no em dashes, no "not just X, it's Y," no banned words like "leverage" or "innovative."
+
+The third: the agent needs YOUR voice, not just your topics. I spent an hour writing ME.md — my background, angles, opinions — and content quality jumped immediately. The model had actual credentials to draw from.
+
+Is it perfect? No. Does it free up hours? Absolutely.
+
+The repo is open source. You can run your own version: [your repo link]
