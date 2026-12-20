@@ -1,0 +1,24 @@
+99% of organizations using AI agents had at least one incident requiring human intervention in 2026.
+
+That stat from EY's survey of 1,754 senior leaders sounds alarming. I read it differently.
+
+It means 99% of organizations are running agents in production. That's the real headline.
+
+The agents are working. The oversight infrastructure hasn't caught up.
+
+This is the same pattern we saw with cloud adoption in 2012-2014. Everyone rushed to move infrastructure to AWS. Then spent 2 years figuring out IAM policies, security groups, and cost alerts. The move was right. The monitoring came second.
+
+Autonomous agents are in that gap right now.
+
+The question isn't "should we use agents?" — that answer is yes and the enterprise world has decided it. 57% adoption doesn't happen unless the ROI is there.
+
+The question is: what does good oversight look like for an agent that makes decisions continuously?
+
+A few patterns that actually work:
+- Agents that write their own audit trail (every decision logged to a file)
+- Hard stop conditions baked into the agent config (never spend more than X, never touch prod without approval)
+- Tiered autonomy: low-risk actions auto-approved, high-risk actions queued for human review
+
+The orgs that get this right will compound their advantage. The ones that don't will keep having "incidents."
+
+Build the runtime. Then build the guardrails.

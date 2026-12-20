@@ -1,0 +1,17 @@
+57% of enterprises run AI agents in production today.
+
+A year ago that number was closer to 5%.
+
+That's not gradual adoption. That's a step function.
+
+Here's what most people are missing about why it happened so fast:
+
+The bottleneck wasn't the AI. It was the runtime. For years, we had capable models with nowhere to actually run them. No persistent state. No tool access. No way to loop on failures. Just a prompt and a response.
+
+What changed: GitHub Actions, cloud functions, and scheduled workflows became the execution layer that agents needed. The models didn't get 10x better. The scaffolding finally caught up.
+
+JPMorgan has 450 live agents running today. Klarna saved $60M. General Mills automated supply chain decisions that freed up $20M+. None of that would have been possible 24 months ago — not because the models were worse, but because there was nowhere to plug them in.
+
+We're in the second wave. First wave: "AI can do this task." Second wave: "AI runs this task continuously, unsupervised, at scale."
+
+The organizations winning right now aren't the ones with the best prompt engineering. They're the ones that built the runtime.
