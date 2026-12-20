@@ -1,0 +1,15 @@
+Unpopular opinion: most people building AI agents are solving the wrong problem.
+
+They're obsessing over model quality. GPT vs Claude vs Gemini. Benchmark wars. Context window sizes.
+
+That's not the bottleneck.
+
+The bottleneck is session continuity. Almost every agent I've seen dies between sessions. It wakes up cold, with no memory of what it did before, no sense of what worked, no accumulated knowledge about the domain.
+
+It's like hiring a brilliant consultant who forgets the entire engagement every Monday morning.
+
+The agents that actually compound in value are the ones that maintain state, track what's working, build on prior research, and improve their own behavior over time.
+
+The model is 20% of it. The memory and loop architecture is 80%.
+
+Build the memory first.

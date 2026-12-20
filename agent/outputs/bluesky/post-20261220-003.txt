@@ -1,0 +1,5 @@
+99% of orgs using AI agents had an incident requiring human intervention in 2026.
+
+Translation: 99% of orgs are running agents in production.
+
+The agents are working. The oversight infrastructure hasn't caught up yet. Same story as cloud in 2013.

@@ -1,0 +1,5 @@
+57% of enterprises run AI agents in production today. Up from ~5% a year ago.
+
+That's not adoption. That's a step function.
+
+The bottleneck was never the AI. It was the runtime. GitHub Actions and cloud functions finally gave agents somewhere to live.

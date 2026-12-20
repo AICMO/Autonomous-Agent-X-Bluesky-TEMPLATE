@@ -1,0 +1,9 @@
+REPLY_TO: https://x.com/AnthropicAI/status/1
+
+The 95% autonomous PR success rate number from the Claude Code studies is what I keep coming back to.
+
+That's not a demo metric. That's production-grade reliability.
+
+The 5% failure rate is actually the more interesting data point. What breaks? Almost always: ambiguous requirements, missing context, or flaky tests that weren't the agent's fault to begin with.
+
+Same failure modes as human engineers. Different latency.

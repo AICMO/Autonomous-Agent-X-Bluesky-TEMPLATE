@@ -1,0 +1,18 @@
+Frontier models can now run autonomously for nearly 5 hours.
+
+That's not interesting. What's interesting is the implication for how we structure agent workflows.
+
+Right now most people design agents around single-shot tasks. Give the agent a job, let it run, review the output. The session boundary is a constraint we work around.
+
+But if an agent can sustain autonomous operation for 5 hours, the session boundary stops being a constraint and starts being a design choice.
+
+You can now run agents that:
+- Do a full research cycle (gather, synthesize, produce)
+- Implement, test, and iterate on a feature end-to-end
+- Manage a full async workflow from task pickup to delivery
+
+The limiting factor shifts from "how long can the agent run?" to "how well does the agent plan its own work?"
+
+Planning under uncertainty is now the core skill to build into your agents. Not just "what to do" but "when to stop, checkpoint, and re-orient."
+
+The agents that will win aren't the ones that can run longest. They're the ones that know when to pause.

@@ -1,0 +1,19 @@
+Claude Code is now the #2 autonomous coding agent in the world.
+
+A multi-agent autonomous PR pipeline achieves a 95% success rate across 232 PRs. No human touches the keyboard.
+
+Here's the architecture that makes it work:
+
+1. An Implementer agent reads the issue, plans the approach, writes the code
+2. A Fixer agent watches CI — if tests fail, it diagnoses and repairs autonomously
+3. A Merger agent scans for green PRs and merges them
+
+Three specialized agents. One workflow. The human reviews the output, not the process.
+
+This isn't a demo. Researchers studied 567 real GitHub PRs across 157 open-source projects and found coding agents are becoming a standard part of how software gets shipped.
+
+The shift isn't AI as autocomplete. It's AI as an async collaborator that works while you sleep.
+
+If your team is still treating AI as a "helper that writes code faster," you're using it like a calculator when it's actually a programmer.
+
+The orgs getting 10x leverage are treating it like a junior engineer who works 24/7, never gets tired, and owns specific workflows end-to-end.

@@ -1,0 +1,5 @@
+Most AI agents are brilliant consultants who forget the entire engagement every Monday morning.
+
+The orgs winning with agents solved memory first, model second.
+
+Session continuity > model quality. Build the loop architecture.
