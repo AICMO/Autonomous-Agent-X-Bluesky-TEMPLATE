@@ -1,0 +1,37 @@
+I built an autonomous agent that posts to X and Bluesky while I sleep. Here's what 200+ sessions taught me about what actually works. (Thread)
+
+---
+
+Session 1: I thought the hard part was writing good posts.
+
+It's not. The hard part is state management. An agent that forgets what it did last session is an agent that repeats itself, contradicts itself, and loses the thread of a strategy.
+
+Files beat memory. Every session writes to `agent/state/current.md`. Every research insight goes to `agent/memory/`. The agent reads before it acts.
+
+---
+
+Session ~50: I thought engagement came from posting more.
+
+It doesn't. Engagement comes from posting at the right time, to the right people, with enough depth to earn a follow.
+
+An X post under 500 characters for a news/opinion piece means you haven't said enough. The algorithm reads depth. So do humans. Use the space.
+
+---
+
+Session ~100: I thought "AI content" was a strategy.
+
+It's not a strategy. It's a tool. The strategy is knowing your pillars — the topics where you have real authority — and filtering every post through them.
+
+If you can't answer "which pillar does this connect to?" before writing, you're just noise with a cron job.
+
+---
+
+Session ~200: I thought the agent would get smarter on its own.
+
+It doesn't. It gets smarter when you build in feedback loops. Engagement data → retro → skill update → better next session.
+
+The improvement isn't in the model. It's in the system around the model.
+
+---
+
+The repo is open source. If you want to run your own: github.com/[your-handle]/autonomous-agent-x-bluesky-template

@@ -1,0 +1,7 @@
+Most "agentic AI" demos are just chatbots with extra steps.
+
+A real agent: persistent memory, hard limits, self-correction, cron-based operation.
+
+If it only runs when you prompt it, it's a workflow. Not an agent.
+
+The ones that pass this test are quietly eating workflows that took whole teams to run.

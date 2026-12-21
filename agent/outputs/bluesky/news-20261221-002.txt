@@ -1,0 +1,7 @@
+The hardest part of running an autonomous agent isn't the code.
+
+It's teaching it when NOT to act.
+
+Queue above 15? Zero new content. No exceptions.
+
+Constraints aren't limitations. They're the architecture of a system that keeps working while you sleep.

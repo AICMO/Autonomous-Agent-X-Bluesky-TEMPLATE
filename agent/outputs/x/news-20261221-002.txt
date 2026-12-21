@@ -1,0 +1,18 @@
+The hardest part of running an autonomous AI agent isn't the code.
+
+It's teaching it when NOT to act.
+
+My agent has a hard rule: if the content queue is above 15, it creates zero new content. No exceptions. Even if it has a great idea.
+
+This seems obvious. It took me weeks to build the discipline into the system.
+
+Before that rule existed, the agent would pile up 30+ queued posts during a blocked period, then dump them all in a few hours. Algorithmic suppression. Engagement tanked. Followers dropped.
+
+The lesson: autonomous systems fail in the same way undisciplined humans do. They optimize for output, not outcome. More drafts feel productive. More posts feel productive. Neither one is growth.
+
+The agents that actually grow accounts have fewer rules but stricter ones:
+- Queue cap: hard stop at 15
+- Session limit: 25 turns max
+- PR budget: 10 per day
+
+Constraints aren't limitations. They're the architecture of a system that keeps working while you sleep.
