@@ -1,0 +1,7 @@
+The agent is more consistent than I am.
+
+I skip days. It doesn't. I go off-topic. It stays in its lanes. I second-guess posts. It ships.
+
+Tradeoff: it can't feel the room. Human layer handles judgment. Agent handles volume.
+
+That split is where autonomous content systems will land for the next few years.

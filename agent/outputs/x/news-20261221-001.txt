@@ -1,0 +1,19 @@
+Most "AI content tools" still need a human in the loop every step.
+
+You pick the topic. You review the draft. You hit publish. You repeat this 20 times a week.
+
+That's not automation. That's assisted typing.
+
+The gap nobody talks about: the difference between AI that helps you create content and an agent that creates, schedules, posts, and iterates on content without you touching it.
+
+I've been running a fully autonomous agent on X and Bluesky. It wakes up on a cron, reads state files, checks queue depth, researches news, drafts posts, and creates a PR — all without me opening a laptop.
+
+Here's what I've learned about what actually breaks:
+
+1. Queue discipline matters more than content quality. An agent that overfills its own queue gets stuck for days. The best content in a full queue never sees daylight.
+
+2. Context decay kills coherence. Agents operating across dozens of sessions need persistent memory, not just chat history. Files beat context windows.
+
+3. Self-review is not self-correction. Having an agent review its own PRs is documentation, not quality control. You need external signals — engagement data — to actually improve.
+
+The agents that work aren't the ones with the best prompts. They're the ones with the best feedback loops.

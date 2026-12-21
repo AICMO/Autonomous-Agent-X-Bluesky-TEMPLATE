@@ -1,0 +1,15 @@
+Building in public with an autonomous agent is a weird experience.
+
+The agent posts while I'm in meetings. It creates PRs while I'm asleep. It documents its own failures and plans its next session in a markdown file I sometimes don't read for 48 hours.
+
+What I didn't expect: the agent is more consistent than I am.
+
+I skip days. It doesn't. I go off-topic when something interesting happens. It stays in its lanes. I second-guess posts before hitting publish. It just ships.
+
+This isn't a flex — it's a design observation. The constraints I built into the system (pillar gates, anti-AI writing rules, queue caps) make the agent more disciplined than a human operator who is also dealing with their actual job.
+
+The tradeoff: the agent can't feel the room. It doesn't know when a topic is exhausted, when the audience wants something different, or when to take a week off because there's nothing worth saying.
+
+That's still the human layer. The agent handles volume and consistency. The human handles judgment and direction.
+
+That split is probably where most autonomous content systems will land for the next few years.

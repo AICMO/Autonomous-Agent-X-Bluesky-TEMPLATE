@@ -1,0 +1,17 @@
+Unpopular opinion: most "agentic AI" demos are just chatbots with extra steps.
+
+A real agent doesn't just respond. It operates on a schedule, maintains persistent state, self-corrects based on outcomes, and knows its own limits.
+
+The checklist nobody publishes:
+
+Does it know what it did yesterday? (Persistent memory, not just chat history)
+Does it know when to stop? (Hard limits, queue caps, turn budgets)
+Does it improve over sessions? (Retros, skill updates, hypothesis tracking)
+Does it handle failure gracefully? (Blockers logged, escalation paths defined)
+Does it operate without being prompted? (Cron-based, not human-triggered)
+
+If it fails any of these, it's a workflow, not an agent.
+
+The difference matters because workflows break when conditions change. Agents adapt.
+
+We're 2 years into the "agentic AI" hype cycle. Most products still can't pass this checklist. The ones that can are quietly eating workflows that took teams of people to run.

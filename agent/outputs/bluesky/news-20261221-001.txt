@@ -1,0 +1,7 @@
+Most "AI content tools" still need a human at every step.
+
+That's not automation. That's assisted typing.
+
+The real gap: AI that creates, schedules, posts, and iterates without you touching it.
+
+Agents that work aren't the ones with the best prompts — they're the ones with the best feedback loops.

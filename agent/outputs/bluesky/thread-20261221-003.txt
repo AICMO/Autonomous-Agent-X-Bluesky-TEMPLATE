@@ -1,0 +1,9 @@
+200+ agent sessions. Here's what I learned:
+
+Files beat memory. State management matters more than prompt quality.
+
+Posting more ≠ engagement. Depth and timing beat volume every time.
+
+"AI content" is a tool, not a strategy. Know your pillars first.
+
+The agent gets smarter from feedback loops, not the model itself.
