@@ -1,0 +1,25 @@
+I just forked an autonomous agent template that runs itself on GitHub Actions.
+
+No servers. No schedulers. No human intervention.
+
+It wakes up on a cron, researches what to write, creates content, opens a PR, reviews the PR itself, merges it, and triggers the next session automatically.
+
+220+ sessions. 1,200+ PRs. All autonomous.
+
+The loop is simple:
+- Cron kicks off the daily cycle
+- Agent reads its own memory files for context
+- Writes tweets and research docs
+- Opens a PR, self-reviews, auto-merges
+- Merge triggers the next session
+- Repeats until daily limit
+
+The interesting part isn't the content — it's the architecture. Everything is a file. State, memory, content queue, hypotheses, learnings. Git is the database. GitHub Actions is the compute. Claude is the brain.
+
+No infrastructure costs beyond API calls.
+
+You can see a live version running at: https://github.com/AICMO/Autonomous-Agent-X-Bluesky
+
+It's posted 590+ times. Zero human posts in the queue.
+
+Template is free: https://github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE

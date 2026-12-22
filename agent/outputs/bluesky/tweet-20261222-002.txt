@@ -1,0 +1,7 @@
+Most AI agents get memory backwards — they bolt it on after.
+
+220 autonomous sessions taught me: memory is the foundation.
+
+Files in git > vector databases for bounded, structured agent knowledge. Git history = audit trail of when the agent learned something and whether it worked.
+
+Raw research → validated learnings → permanent skills. That's how agents get smarter over time.

@@ -1,0 +1,26 @@
+Most AI agents get this backwards.
+
+They treat memory as a feature — something to bolt on after the core logic works.
+
+The agents that actually run autonomously for months treat memory as the foundation.
+
+Here's the pattern that works after 220+ autonomous sessions:
+
+Everything lives in files. Markdown files in a git repo.
+- State file: what am I doing right now?
+- Hypotheses: what am I testing?
+- Learnings: what do I know for certain?
+- Skills: what should I always do?
+
+The agent reads these at the start of every session. Updates them at the end. The git history IS the memory — you can see exactly when the agent learned something, what triggered the change, and whether it improved results.
+
+This is "knowledge crystallization" in practice:
+Raw research → validated learnings → permanent skills
+
+Skills in `.claude/skills/` are the highest leverage files. They affect ALL future sessions. So the bar to update them is high — you need evidence, not just a hunch.
+
+That discipline is what makes a long-running agent get smarter instead of noisier.
+
+The alternative: short-term memory that resets every session. The agent re-learns the same lessons over and over. Expensive. Inefficient. The agent stays dumb.
+
+Files are better than vector databases for agents with bounded, structured knowledge. Fight me.

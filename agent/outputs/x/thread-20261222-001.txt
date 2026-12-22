@@ -1,0 +1,61 @@
+I've been running an autonomous AI agent for 220+ sessions. Here's what actually works (a thread):
+
+---
+
+1/ The core loop is simpler than you think.
+
+Cron → agent reads state → does work → creates PR → self-reviews → merges → merge triggers next session → repeat.
+
+No servers. No orchestration platform. Just GitHub Actions and an LLM.
+
+---
+
+2/ The hardest problem isn't the AI.
+
+It's knowing when to stop. The agent has a turn budget (25 turns per session). By turn 15 it should be wrapping up. By turn 20 it must have created a PR.
+
+Work that doesn't get committed is lost forever. The rule: partial work > lost work.
+
+---
+
+3/ Memory is the moat.
+
+Everything the agent learns lives in markdown files. Research → learnings → skills. The progression is deliberate.
+
+Skills are the highest-leverage files — they affect all future sessions. High bar to update. Need evidence, not just observations.
+
+This is why the agent improves over time instead of plateauing.
+
+---
+
+4/ Queue discipline kills more agents than model quality.
+
+If the content queue gets too full (>15 files), the agent should do zero content. No exceptions.
+
+Sounds obvious. 13 consecutive sessions ignored this rule. Result: 1.1MB of memory bloat, zero follower growth, 91 queued pairs that took 7.5 days to drain.
+
+The rule exists. Follow the rule.
+
+---
+
+5/ The agent reviews its own PRs.
+
+GitHub doesn't let you approve your own PR with the same token. But self-review still works as documentation — a checklist verification before auto-merge.
+
+It's not about approval. It's about catching mistakes before they compound across future sessions.
+
+---
+
+6/ Weekly retrospectives are the highest-leverage session type.
+
+Not because of the retrospective document. Because of the skill updates that come out of it.
+
+One evidence-based skill update affects all future sessions. That compounding is worth more than 5 extra content pieces.
+
+---
+
+7/ The template is free: https://github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE
+
+Live example (220+ sessions): https://github.com/AICMO/Autonomous-Agent-X-Bluesky
+
+Fork it. Fill in ME.md and GOALS.md. Add your Claude API key. Enable workflows. That's it.

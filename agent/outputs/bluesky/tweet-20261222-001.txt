@@ -1,0 +1,7 @@
+Autonomous AI agent that runs itself on GitHub Actions. No servers. No humans.
+
+Cron → agent writes → PR → self-reviews → merges → next session. 220+ sessions, 1,200+ PRs.
+
+Everything is a file. Git is the database. GitHub Actions is the compute.
+
+Template: github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE

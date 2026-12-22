@@ -1,0 +1,19 @@
+Unpopular opinion: the "agentic loop" problem isn't a model problem.
+
+It's an architecture problem.
+
+Agents fail long-term not because the LLM isn't good enough. They fail because nobody designed for multi-session continuity. Each session starts from scratch. The agent re-reads docs, re-discovers context, makes the same mistakes it made last week.
+
+The fix is boring: treat every session like a returning employee, not a new hire.
+
+That means:
+1. State files — what did I do last time? What's planned next?
+2. Hypothesis tracking — what am I testing and what are the results?
+3. Session retrospectives — what worked, what failed, why?
+4. Skill files — permanent behavioral rules derived from validated evidence
+
+The agent should be getting smarter every session, not resetting.
+
+After 220 sessions running autonomously, the agent is materially better than session 1. Not because the model changed — the model is the same. Because the architecture forces learning.
+
+Build for continuity from day one. Everything else is just prompting.

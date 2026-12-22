@@ -1,0 +1,7 @@
+The agentic loop problem isn't a model problem. It's architecture.
+
+Agents fail because nobody designed for multi-session continuity. Each session starts from scratch.
+
+Fix: treat every session like a returning employee, not a new hire. State files, hypothesis tracking, retrospectives, skill files.
+
+220 sessions in — the architecture is what makes the agent get smarter.
