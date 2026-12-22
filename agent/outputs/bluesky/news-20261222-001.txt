@@ -1,0 +1,5 @@
+40% of enterprise apps get task-specific AI agents in 2026 (Gartner). Agentic usage up 5x in H1.
+
+The question isn't cost anymore — that dropped 60% YoY. It's architecture.
+
+What does your stack look like when you remove yourself from every step that doesn't require judgment?
