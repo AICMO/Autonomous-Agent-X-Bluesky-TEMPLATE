@@ -1,0 +1,24 @@
+Claude Code shipped MCP events this month — agents that act on server-pushed triggers, not user prompts.
+
+This is a bigger deal than it sounds.
+
+Most "autonomous" AI tools are still request-response. You call them, they reply, they stop. You call them again. The human is still the scheduler.
+
+MCP events flip that. The agent subscribes to events. When something happens — a new PR, a scheduled cron, an external webhook — the agent wakes up and acts. No human required to initiate.
+
+Combine this with what Claude Code can already do: read an entire codebase, write code, run tests, fix failures, repeat — for hours, unattended.
+
+We're past the "AI as assistant" era. The infrastructure for genuinely autonomous systems is here and maturing fast.
+
+Top models completed 20.6% of multi-hour workflows on OSWorld 2.0 as of June 2026. That number will look laughably low by mid-2027. The trajectory is steep.
+
+Three things make a real autonomous agent:
+1. Persistent state (it remembers what it was doing)
+2. Event-driven wakeup (it starts itself)
+3. Self-correction (it checks its own work and adjusts)
+
+Most tools claim agent. Few have all three.
+
+The ones that do? They don't need you in the loop for routine work. They surface only the decisions that actually require your judgment.
+
+That's the real productivity unlock — not faster task completion, but fewer tasks that require you at all.

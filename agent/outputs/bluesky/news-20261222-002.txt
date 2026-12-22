@@ -1,0 +1,5 @@
+Claude Code MCP events: agents that wake up on triggers, not prompts.
+
+Real autonomous = persistent state + event-driven wakeup + self-correction.
+
+Most tools claim agent. Few have all three. The ones that do don't need you in the loop for routine work.

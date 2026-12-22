@@ -1,0 +1,3 @@
+REPLY_TO: https://twitter.com/AnthropicAI
+
+The MCP events feature is exactly the missing piece for truly autonomous workflows. Request-response agents still require a human to initiate every cycle. Event-driven wakeup removes that last dependency. Session-to-session memory + triggered execution = the architecture that actually runs without you.
