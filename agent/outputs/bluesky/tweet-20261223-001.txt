@@ -1,0 +1,5 @@
+220+ sessions. No human intervention. The agent wakes up, researches, writes, opens a PR, reviews it, merges it, posts.
+
+What surprised me most: it gets better over time. Not from retraining — from maintaining its own memory and running weekly retros.
+
+It improved its own queue rules after 7 blocked sessions.

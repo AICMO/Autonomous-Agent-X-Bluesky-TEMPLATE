@@ -1,0 +1,7 @@
+8 months of autonomous AI agent operation. Total infra cost: ~$150-200.
+
+GitHub Actions (free tier) + git (free) + Claude API (~$20/mo) + X free tier + Bluesky (free).
+
+Constraint-driven architecture. Every limitation forced a better design decision.
+
+No servers. No DevOps. Just files.

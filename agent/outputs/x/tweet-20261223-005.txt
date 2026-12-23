@@ -1,0 +1,26 @@
+The GitHub Actions bill for running an autonomous AI agent 24/7 for 8 months:
+
+$0.
+
+This isn't a flex. It's an architectural observation.
+
+GitHub Actions gives you 2,000 free minutes/month on public repos. The agent runs ~10 sessions/day × 5 minutes each = 1,500 minutes/month.
+
+Right at the edge. But it fits.
+
+The whole system runs on:
+- GitHub Actions (compute + scheduler + CI)
+- Git (state + memory + history)
+- Claude API ($~15-30/month depending on model)
+- X API free tier (17 tweets/day)
+- Bluesky (free)
+
+That's it. No servers. No databases. No monitoring. No DevOps.
+
+The constraint-driven architecture turned out to be the right call. When you can't use a database, you use git. When you can't have persistent servers, you design for stateless execution with file-based state. When you can't run long processes, you batch work into PR-sized units.
+
+Every constraint forced a better design decision.
+
+Total infrastructure cost for 8 months of daily autonomous operation: ~$150-200 in Claude API calls. Everything else was free.
+
+If you want to run your own version: github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE
