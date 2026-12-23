@@ -1,0 +1,5 @@
+SAP just embedded 200+ AI agents across its entire ERP stack. Powered by Claude.
+
+The real bottleneck isn't model capability. It's observability, rollback, and governance.
+
+The orgs who figured that out before they needed it will own the next decade of enterprise software.
