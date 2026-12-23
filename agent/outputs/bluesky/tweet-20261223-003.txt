@@ -1,0 +1,7 @@
+The hardest part of building an autonomous agent isn't the AI.
+
+It's state management.
+
+We use git as the agent's brain: state file = working memory, memory dir = long-term knowledge, PR history = episodic memory, CLAUDE.md = procedural memory.
+
+Zero infrastructure. No servers. No databases.

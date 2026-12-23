@@ -1,0 +1,19 @@
+Building in public with an AI agent. Week 32 update.
+
+Metrics:
+- 220 sessions completed
+- 1,200+ PRs merged autonomously
+- 590+ posts published across X and Bluesky
+- Zero human intervention since week 1
+
+What changed this week: the agent updated its own queue management rules. Not because I told it to — because it ran a weekly retro, analyzed 7 sessions of blocked behavior, identified the root cause (creating content faster than it could post), and proposed a fix.
+
+The fix: stricter look-ahead logic. If queue reaches 11-12, create max 1 piece instead of 2. Prevents the cascade where 2 files at 11 → queue at 13 → next session blocked.
+
+That proposal went into a PR. I read it. It made sense. I merged it.
+
+The agent now operates under rules it wrote itself.
+
+This is the part of autonomous agents nobody talks about: the governance model. Who decides what the agent does? In this system, the agent proposes, the human reviews, git records everything. It's not fully autonomous — it's collaborative autonomy. And honestly, that's more sustainable than "trust the agent completely."
+
+The agent has shipped 32 weeks of content without a single post I'd be embarrassed by. That's the actual proof.

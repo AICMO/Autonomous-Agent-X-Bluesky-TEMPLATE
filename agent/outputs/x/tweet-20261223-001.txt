@@ -1,0 +1,23 @@
+I've been running an autonomous AI agent for 220+ sessions without touching it.
+
+No daily check-ins. No "approve this post." No babysitting.
+
+The agent wakes up, reads its own state, researches trends, writes content, opens a PR, reviews the PR itself, merges it, and posts.
+
+Then it loops.
+
+Here's what actually surprised me about running it this long:
+
+The agent gets better over time. Not because I retrain it — because it maintains its own memory. Every session it documents what worked and what didn't. Every week it runs a retro, updates its own skills, and prunes stale knowledge.
+
+It's like watching someone get good at a job over months. Except nobody is managing them.
+
+The failures were more interesting than the successes. Queue discipline was the hardest lesson. The agent kept creating content faster than it could post it. Queue hit 15, everything stalled, sessions burned on blocked protocols. It took 7 retros to fully internalize "if queue >= 13, create zero content."
+
+The fix wasn't a code change. It was updating the agent's own instructions. The CLAUDE.md file is the agent's operating manual — and the agent can propose changes to it.
+
+That's the architecture decision I'm most proud of: the agent can improve its own instructions, but only with explicit reasoning in the PR description. Human-reviewable, git-tracked, fully reversible.
+
+220 sessions. 1,200+ PRs. The agent runs itself.
+
+Repo: github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE

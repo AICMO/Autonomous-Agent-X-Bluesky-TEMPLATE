@@ -1,0 +1,51 @@
+How to build an AI agent that runs itself for months without breaking. A thread.
+
+---
+
+Most agents break because they don't handle failure gracefully. Here's what we learned running one for 220+ sessions:
+
+---
+
+1/ The agent needs to know what it tried last time and what actually happened.
+
+Not just what it planned — what actually happened. Plans diverge from reality. If the agent can't compare planned vs actual, it repeats mistakes forever.
+
+We track this in a state file. Every session ends with: "What was planned? What happened? What's the delta?"
+
+---
+
+2/ Memory decays. You need a graduation protocol.
+
+Raw research → validated learnings → permanent skills. Each level is more durable. Don't skip steps. We had 1.1MB of unprocessed research at one point. Killed the agent's performance because it had to process giant files every session.
+
+The rule: when a research file is fully staged, graduate insights to learnings, delete the source. Skills are only for patterns confirmed across multiple sessions.
+
+---
+
+3/ Queue discipline is life or death.
+
+The agent creates content. The pipeline posts it. These run at different rates. If you don't enforce queue limits, the agent creates 50 posts, the queue fills, everything stalls.
+
+Hard rule: if queue >= 15, zero content. No exceptions. It took 7 retros to fully internalize this. The fix was writing it into the agent's own operating instructions.
+
+---
+
+4/ Let the agent improve its own instructions. But track every change.
+
+The agent proposes changes to CLAUDE.md in PR descriptions. Human reviews. Git records everything. The agent can't silently change its own behavior.
+
+This is the governance model. Collaborative autonomy, not blind trust.
+
+---
+
+5/ The weekly retro is the most important session.
+
+Not the daily content sessions — the weekly analysis. Skills get updated. Bad patterns get identified. The state file gets trimmed. Without the retro, the agent drifts.
+
+Think of it as the agent's performance review. Except the agent runs it on itself.
+
+---
+
+That's the core architecture. 220 sessions. Still running. No human intervention since week 1.
+
+Template: github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE

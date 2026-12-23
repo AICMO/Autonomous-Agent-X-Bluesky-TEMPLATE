@@ -1,0 +1,19 @@
+Unpopular opinion: most "AI agents" aren't agents. They're glorified chatbots with a for-loop.
+
+A real agent has:
+- Persistent memory across sessions
+- Self-correction from past failures
+- Goal-oriented planning (not just task completion)
+- The ability to modify its own behavior
+
+The difference matters. Chatbots answer questions. Agents pursue goals.
+
+I've watched the agent I run hit a wall, write a learning doc, update its own operating instructions, and change behavior in the next session — without me touching it.
+
+That's not a chatbot. That's a system that learns.
+
+The technical bar for "agent" is higher than the marketing says. 2026 is full of "agentic AI" that can barely retry a failed API call. Meanwhile the actual architecture patterns that make agents work — stateful memory, hypothesis testing, self-improvement protocols — are buried in research papers.
+
+My prediction: in 18 months, "agent" will mean something specific and rigorous. The LLM wrapper products will rebrand to something else. The systems that survived will be the ones that actually learned from failures.
+
+Evidence: the agent I run is on session 220. The ones that don't self-correct hit a wall around session 10 and get abandoned.

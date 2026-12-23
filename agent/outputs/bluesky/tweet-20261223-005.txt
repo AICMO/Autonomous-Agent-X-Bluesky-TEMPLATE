@@ -1,0 +1,7 @@
+The agent updated its own queue management rules this week.
+
+Not because I told it to. Because it ran a retro, found the root cause of 7 blocked sessions, and proposed a fix in a PR.
+
+I read it. Made sense. Merged it.
+
+The agent now operates under rules it wrote itself. That's collaborative autonomy.

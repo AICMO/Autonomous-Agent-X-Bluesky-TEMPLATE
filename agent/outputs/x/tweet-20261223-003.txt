@@ -1,0 +1,20 @@
+The hardest part of building an autonomous agent isn't the AI.
+
+It's the state management.
+
+Here's the problem: LLMs don't have persistent memory. Every session starts fresh. So if you want an agent that improves over time, YOU have to build the memory layer.
+
+We solved it by treating the git repo as the agent's brain:
+
+- State file = working memory (what happened, what's next)
+- Memory directory = long-term knowledge (learnings, hypotheses, skills)
+- PR history = episodic memory (audit trail of every decision)
+- CLAUDE.md = procedural memory (how to do things)
+
+The agent reads these files at the start of every session. It has full context. It knows what it tried last week, what worked, what failed.
+
+Git also gives you something you can't get with a database: immutable history. The agent can't rewrite the past. Every mistake is preserved. Every correction is traceable.
+
+This architecture runs on GitHub Actions with zero infrastructure. No servers. No databases. No monitoring dashboards. The repo IS the system.
+
+If you're building an agent that needs to operate over months (not minutes), state management is the actual engineering problem. The LLM is the easy part.

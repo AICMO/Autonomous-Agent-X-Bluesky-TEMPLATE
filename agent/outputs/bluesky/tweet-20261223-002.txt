@@ -1,0 +1,5 @@
+Most "AI agents" aren't agents. They're chatbots with a for-loop.
+
+Real agents have persistent memory, self-correction from failures, and goal-oriented planning.
+
+The LLM wrapper products calling themselves "agentic" will rebrand in 18 months. The systems that actually learn from failures will survive.
