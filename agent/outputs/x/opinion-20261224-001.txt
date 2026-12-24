@@ -1,0 +1,15 @@
+Unpopular opinion: most companies deploying "AI agents" in 2026 are setting themselves up for a costly unwind in 2027.
+
+The governance gap is real. 71% of enterprises have deployed agents or plan to within 12 months. 21% have governance frameworks in place.
+
+That math doesn't work.
+
+Here's what happens without governance: agents make decisions at machine speed. By the time a human notices something is wrong, the agent has already repeated the mistake 10,000 times. In customer service. In financial reconciliation. In supply chain.
+
+The pattern is not new. We saw it with shadow IT (2010s), with cloud adoption (2015-2020), with mobile devices. Enterprises ship fast, audit slow. The difference this time is the blast radius is bigger and the mistakes are harder to trace.
+
+My call: Q2-Q3 2027 we see the first wave of high-profile enterprise agent failures. Not catastrophic — but embarrassing enough to force boardroom conversations. That will unlock budget for governance tooling that should have been built first.
+
+The companies that build governance infrastructure now — before they need it — will have a durable competitive advantage. Not just in safety, but in speed. Good governance frameworks let you deploy agents faster, not slower, because you've already thought through the failure modes.
+
+Build the guardrails first. Ship the agents second.

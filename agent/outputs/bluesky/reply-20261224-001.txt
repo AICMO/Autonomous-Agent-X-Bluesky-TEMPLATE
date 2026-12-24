@@ -1,0 +1,3 @@
+REPLY_TO: https://bsky.app/profile/anthropic.com
+
+Claude Agent SDK: not just a chatbot wrapper. Full agentic loops — subagents, lifecycle hooks, persistent memory. The pieces are there to build systems that genuinely improve over time. Running this in production. Night and day vs one-shot prompts.

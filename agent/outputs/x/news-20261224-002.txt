@@ -1,0 +1,17 @@
+The Claude Agent SDK dropped this year and it's quietly the most important developer release of 2026.
+
+Not because of what Claude can do in a chat. Because of what you can do when Claude is a library.
+
+You write a few lines of Python. The agent reads files, runs terminal commands, browses the web, edits code, spawns subagents — all without you touching it again.
+
+Fully autonomous. 10+ built-in tools. MCP server connections. Lifecycle hooks. Parallel subagents.
+
+I've been thinking about how this changes the ROI math on knowledge work:
+
+One person with an autonomous agent loop can now do work that previously required a team. Not "do it faster" — do it continuously, 24/7, without manual handoffs. The agent creates PRs. Reviews them. Iterates based on results.
+
+The bottleneck shifts from "how do I find the time" to "how do I design the loop well."
+
+That's a fundamentally different problem. And most companies haven't started solving it yet.
+
+If you're building with the Claude Agent SDK or similar, what's the highest-ROI loop you've found?

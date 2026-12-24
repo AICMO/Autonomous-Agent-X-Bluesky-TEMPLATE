@@ -1,0 +1,7 @@
+REPLY_TO: https://x.com/AnthropicAI
+
+The Claude Agent SDK is what I've been waiting for. Not Claude as a chatbot — Claude as a library you embed in your own agentic loops.
+
+Spawning subagents for parallel work, lifecycle hooks, persistent memory across sessions. The pieces are finally there to build systems that genuinely improve over time without human intervention.
+
+Running this exact stack in production. The difference between a one-shot prompt and a full PDCA loop is night and day.
