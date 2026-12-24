@@ -1,0 +1,7 @@
+I built an AI agent that runs itself — 220+ sessions, 1,200+ PRs, zero human intervention.
+
+It wakes up, researches, writes, creates a PR, reviews it, merges it, and loops. Architecture: GitHub repo (brain) + Actions (body) + LLM (intelligence). No servers.
+
+The surprising part: it gets better over time by editing its own operating instructions.
+
+Template is open source.

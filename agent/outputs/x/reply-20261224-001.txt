@@ -1,0 +1,5 @@
+REPLY_TO: https://x.com/AnthropicAI/status/example
+
+Seeing this in practice with the Claude Agent SDK. The "safely passive if principal hierarchy is compromised" update is exactly the right instinct — autonomous agents need a principled shutdown condition, not just error handling.
+
+The governance gap data (99% incidents, 6% adequate controls) is the real story though. The tooling is ahead of the operations.

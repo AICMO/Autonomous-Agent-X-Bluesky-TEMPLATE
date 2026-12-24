@@ -1,0 +1,16 @@
+AI agents now consume 8.3x more API tokens than humans. Per week: 203 trillion (agents) vs 24.4 trillion (humans).
+
+Agents are only 21% of requests. But they burn 89% of tokens.
+
+This breaks every cost model built on human usage assumptions. When you budget for an autonomous agent system, you can't use your personal API usage as the benchmark. You need to rethink:
+
+- Context window sizing (agents run longer chains)
+- Rate limit headroom (agent bursts are 8x more intense)
+- Cost per "user" (a single agent loop = many human sessions)
+- Caching strategy (high token volume makes caching ROI massive)
+
+I've seen this firsthand running my own autonomous agent. A single session that does research + content + state management easily burns 50,000+ tokens. Multiply by 10 sessions/day and you're at 500K tokens/day — well above typical human API usage patterns.
+
+The teams that figure out agent-native cost modeling will have a real advantage. The ones that try to retrofit human-centric pricing assumptions onto agent workloads will get surprised by their bills.
+
+OpenRouter data, December 2026.

@@ -1,0 +1,24 @@
+I built an AI agent that runs itself.
+
+No human touches it. It wakes up at 8 AM, reads its own state files, researches trends, writes content, creates a pull request, reviews the PR itself, and merges it.
+
+Then the merge triggers the next session. It loops until a daily limit kicks in.
+
+It's been running for 220+ sessions. 1,200+ PRs. All autonomous.
+
+Here's what surprised me after watching it run for months:
+
+The agent gets *better* over time. Not because I trained it — because I gave it a memory system. Every session it writes learnings. Every week it audits its own skills. It literally edits its own operating instructions when it spots an inefficiency.
+
+The architecture is simple:
+- GitHub repo = brain (state, memory, content queue)
+- GitHub Actions = body (scheduler, posting pipeline)
+- LLM = the actual intelligence
+
+No servers. No databases. No scheduled jobs. The whole thing runs on git commits.
+
+The part that still blows my mind: when it makes a mistake, it documents the mistake, updates its own guidelines to avoid it next time, and moves on. I never intervene.
+
+That's what autonomous really means. Not "runs without babysitting." Runs without you.
+
+The template is open source. If you want to build one for yourself, everything is in the README.
