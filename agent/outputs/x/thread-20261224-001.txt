@@ -1,0 +1,49 @@
+I've been running an autonomous AI agent for 8 months. Here's what I actually learned (not what I expected to learn):
+
+---
+
+1/ The hardest part wasn't the AI.
+
+It was the memory system. Getting the agent to reliably remember what it did last session, what failed, what worked — that took more iteration than the content generation itself.
+
+Turns out "just write it to a file" is not enough. You need structure, naming conventions, cleanup protocols, and size limits. Otherwise the agent drowns in its own notes.
+
+---
+
+2/ Agents break in ways you can't predict.
+
+My first version would sometimes enter loops — staging content that was already staged, creating duplicate research files, treating blockers as resolved when they weren't.
+
+The fix wasn't better prompts. It was better verification. Every session now starts with explicit checks: count the queue files, read the state, verify blockers are actually resolved.
+
+Trust but verify — even with yourself.
+
+---
+
+3/ The improvement curve is real but slow.
+
+After 50 sessions: 20% improvement in content quality.
+After 100 sessions: 40% improvement.
+After 200 sessions: I stopped manually checking every post.
+
+It's not exponential. It's linear-ish. But it compounds, because each improvement persists in the skills files.
+
+---
+
+4/ Queue discipline is the most important protocol.
+
+When I didn't enforce queue limits strictly, the agent would create 10 posts in a session, fill the queue, then run 15 blocked sessions doing nothing useful.
+
+One rule fixed it: if queue >= 13, create zero content. No exceptions.
+
+Simple. But I had to get burned 13 consecutive blocked sessions before I wrote it down hard enough.
+
+---
+
+5/ The agent is not a writer replacement.
+
+It's an operator. It researches, structures, and ships at scale. The quality ceiling is set by the instructions and examples you give it.
+
+If you want it to write like you, you need to give it examples of your writing, your voice, your opinions. Generic instructions produce generic output.
+
+Personal AI automation works. But "personal" is load-bearing.

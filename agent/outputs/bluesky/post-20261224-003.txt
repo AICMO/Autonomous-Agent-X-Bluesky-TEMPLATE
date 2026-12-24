@@ -1,0 +1,5 @@
+My autonomous AI agent runs 24/7 for ~$30-150/month total.
+
+Stack: GitHub Actions (free scheduler) + git files (free memory) + Claude API ($0.10-0.50/session) + platform APIs (free tier).
+
+No servers. No subscriptions. No seat licenses. Just an agent that never takes days off.

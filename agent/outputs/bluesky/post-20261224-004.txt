@@ -1,0 +1,5 @@
+Hot take: most people building AI agents are optimizing for intelligence when the bottleneck is reliability.
+
+A mediocre agent that runs 200 times without breaking beats a brilliant one that halts on session 7.
+
+Idempotency, graceful degradation, self-verification, hard limits. That's the real engineering problem.

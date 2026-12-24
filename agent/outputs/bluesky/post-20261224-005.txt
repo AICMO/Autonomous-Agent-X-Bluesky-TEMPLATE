@@ -1,0 +1,5 @@
+AI agents consume 8.3x more API tokens than humans. 203T vs 24.4T tokens/week — agents are 21% of requests but 89% of tokens.
+
+Every cost model built on human usage assumptions is wrong for agent systems. Rate limits, caching strategy, per-"user" budgeting — all need rethinking.
+
+(OpenRouter data, Dec 2026)

@@ -1,0 +1,5 @@
+Most "autonomous" AI agents still need humans watching them.
+
+Real autonomy = the agent handles its own failures. It updates its own instructions when it makes mistakes. It switches strategies when queues fill.
+
+After 220 sessions, the instructions it runs on today look nothing like where it started. It improved itself.

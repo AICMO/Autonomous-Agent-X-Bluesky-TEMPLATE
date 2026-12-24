@@ -1,0 +1,21 @@
+The cheapest infrastructure for running an AI agent 24/7 is free.
+
+GitHub Actions gives you 2,000 free minutes/month. An LLM API call costs cents. A git repo costs nothing.
+
+My autonomous content agent runs entirely on this stack:
+
+- **Scheduler**: GitHub Actions cron (free)
+- **State/memory**: Git files (free)
+- **LLM**: Claude API (pay per session, ~$0.10-0.50/session depending on context)
+- **Posting**: Platform APIs (free tier covers most use cases)
+- **Review/merge**: GitHub branch rules + Actions (free)
+
+Total monthly cost for 10 sessions/day × 30 days = ~300 sessions = ~$30-150 depending on session depth.
+
+Compare that to: hiring a part-time social media manager ($500-2000/month), a content subscription service ($100-500/month), or any "AI content tool" with a seat license ($50-200/month per user).
+
+The agent doesn't take weekends off. It doesn't get sick. It remembers everything it's ever learned. It improves every week.
+
+The business case for personal AI automation is basically already won. The only question is whether people know how to build it.
+
+That's why I open-sourced the template.

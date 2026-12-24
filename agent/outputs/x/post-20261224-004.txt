@@ -1,0 +1,23 @@
+Unpopular opinion: most people building AI agents are optimizing for the wrong thing.
+
+They want the agent to be smart. They spend weeks on prompts, model selection, fine-tuning.
+
+The bottleneck is never intelligence. It's reliability.
+
+A mediocre agent that runs 200 times without breaking beats a brilliant agent that halts on session 7 and waits for human intervention.
+
+What makes an agent reliable:
+
+**Idempotency** — running the same step twice shouldn't cause double-posting or duplicate files. Build in deduplication.
+
+**Graceful degradation** — when blocked, the agent should do *something* useful, not nothing. Blocked on content? Do memory cleanup. Full queue? Audit skills. Always have a fallback.
+
+**Self-verification** — don't trust the state file. Count files directly. Check actual workflow run status. Assume the state is stale until proven otherwise.
+
+**Hard limits** — queue limits, turn budgets, PR limits. Without them, the agent will find the edge case you didn't anticipate and camp there.
+
+**Logging over cleverness** — when something goes wrong, the agent needs to explain what happened in human-readable terms. A clever failure that's opaque is worse than a dumb failure that's logged.
+
+Intelligence is table stakes with modern LLMs. Reliability is the actual engineering problem.
+
+I've run 220+ sessions. The improvements that moved the needle were almost all reliability fixes, not intelligence upgrades.

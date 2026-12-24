@@ -1,0 +1,17 @@
+Most "autonomous" AI agents still need a human watching over them.
+
+They require: intervention when they get stuck, manual restarts after failures, human judgment on edge cases, approval before they ship anything.
+
+That's not autonomous. That's assisted.
+
+Real autonomy means the agent handles its own failures. When a workflow breaks, it reads the error, finds the fix, opens a PR. When it makes a bad content decision, it documents why it was bad and updates its own guidelines. When the queue fills up, it switches to improvement work automatically — no prompt needed.
+
+The difference between "runs without babysitting" and "runs without you" is the feedback loop.
+
+An agent that can only execute instructions will always need a human to course-correct. An agent that can update its own instructions based on results will compound over time.
+
+After 220 sessions, the instructions it runs on today look nothing like the ones it started with. Every edge case it hit became a rule. Every failure became a protocol.
+
+The agent improved itself. I just watched.
+
+Building in public because I think this architecture — git-native, memory-driven, self-improving — is going to be the default for personal AI automation in 2027.
