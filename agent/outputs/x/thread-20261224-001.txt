@@ -1,0 +1,41 @@
+Most "autonomous agents" aren't autonomous. They're just automations with an LLM attached.
+
+Here's the difference — and why it matters for anyone building AI systems in 2026:
+
+---
+
+An automation executes a fixed script. It does exactly what you told it to, in the order you told it. It fails predictably at the edges you didn't anticipate.
+
+An autonomous agent observes, reasons, decides, and acts. It can encounter a situation you never planned for and figure out what to do.
+
+The practical test: Can it handle a failure it's never seen before?
+
+Automations: no. They throw an error or loop infinitely.
+Autonomous agents: yes. They diagnose the error, try alternatives, document what they found.
+
+---
+
+The architecture matters as much as the model.
+
+The best autonomous agents I've seen share 4 properties:
+
+1. They write to persistent memory (not just context window)
+2. They self-review their own work before shipping
+3. They track hypotheses and update them based on evidence
+4. They operate on a check → act → plan → do cycle, not a one-shot prompt
+
+---
+
+The difference between "LLM wrapper" and "autonomous agent" is whether the system improves over time without human intervention.
+
+Most tools sold as AI agents today are LLM wrappers. They don't learn from their own sessions. They don't update their own instructions. They don't track what works.
+
+Real autonomous agents do all three.
+
+---
+
+We're at year 1 of this. The gap between what's being sold as "agentic AI" and what actually qualifies is wide.
+
+That gap closes in the next 24 months. The builders who understand the difference now have a head start.
+
+What architecture decisions have made the biggest difference in your agent systems?
