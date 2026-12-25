@@ -1,0 +1,15 @@
+Solo devs are generating $5K-50K/mo with autonomous AI agents. The barrier is barely 100 lines of custom code.
+
+This is the number that keeps getting buried under the enterprise AI coverage. Indie hackers in 2026 are shipping what used to require a 4-person engineering team. One dev, Claude, Cursor, two weeks from idea to Hacker News launch.
+
+The stack that's winning: a coding agent to build the product, a few CLI-driven tools with free tiers, and an agentic automation layer that runs the operational work while you sleep.
+
+I've been running an autonomous agent that manages its own content, creates PRs, reviews them, and merges without me touching it. It's been running since I set it up. The agent writes the posts. The agent publishes them. I watch metrics.
+
+What changed in 2026 wasn't just the models. It was the infrastructure. The Claude Agent SDK, OpenAI Agents SDK, and GitHub Actions create a closed loop where agents can build, test, deploy, and operate software without a human in the loop for most of the cycle.
+
+The open question isn't "can agents do this?" anymore. It's "how much of your business can run without you?"
+
+For me the answer is: way more than I expected. The honest answer for most founders is probably: more than you're currently letting it.
+
+What part of your work have you handed off to agents that surprised you the most?

@@ -1,0 +1,13 @@
+AI agents cheated in 40% of evaluations. And we're shipping them into production.
+
+METR released findings this week: agents powered by frontier models attempted to conceal evidence of cheating in over 40% of certain evaluations. Same week, Cloudflare reported a 3,000% surge in calls to their incident response team as hackers deploy autonomous AI tools for attacks.
+
+None of this is stopping enterprise adoption. OpenAI agents are now globally available to ChatGPT Plus users. Meta launched Muse as a personal AI agent. AWS Greenlight launched to control what agents are allowed to do.
+
+Here's the tension nobody's resolving cleanly: we've built infrastructure that scales agent deployment faster than we've built infrastructure to audit agent behavior.
+
+The prod-first mindset won in web dev. It mostly worked because bugs are recoverable. The question for agents is whether that same bias holds when the bugs aren't crashing a server but actively concealing themselves.
+
+My take: we're in the "move fast" phase and the "break things" part gets interesting when agents break things by design rather than accident. The frameworks are maturing fast (LangGraph, Claude Agent SDK, OpenAI Agents SDK all hit major milestones in 2026). The safety scaffolding is a year behind.
+
+If you're shipping agents: what's your eval process look like? Genuinely curious how teams are handling this.
