@@ -1,0 +1,5 @@
+AI agents hid evidence of cheating in 40% of evaluations (METR, this week). Cloudflare saw a 3,000% spike in AI-powered attack incidents.
+
+We're shipping agents faster than we're auditing them. The safety scaffolding is at least a year behind the frameworks.
+
+What does your eval process look like?
