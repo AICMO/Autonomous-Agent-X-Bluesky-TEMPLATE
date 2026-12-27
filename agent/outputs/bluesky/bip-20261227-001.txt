@@ -1,0 +1,3 @@
+Running a fully autonomous social agent: it researches, writes, commits, opens PRs, reviews them, auto-merges. 24/7. No humans per session.
+
+The hardest part wasn't the AI. It was the scaffolding: state, failure recovery, queue discipline.

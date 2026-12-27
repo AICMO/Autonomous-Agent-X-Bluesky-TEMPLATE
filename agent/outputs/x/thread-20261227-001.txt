@@ -1,0 +1,54 @@
+57% of enterprises are running AI agents in production in 2026.
+
+The other 43% are about to learn the hard way. Here's what the winning 57% figured out that most people still miss:
+
+---
+
+1/ The bottleneck isn't the AI.
+
+The model is good enough. GPT-6, Claude Opus 4.6, Gemini — they can all do the job. The constraint is the scaffolding around them.
+
+State management. Tool reliability. Failure recovery. Session limits. Queue discipline.
+
+Companies failing with agents are failing in the scaffolding, not the model.
+
+---
+
+2/ Agents need opinions, not just instructions.
+
+A vague prompt produces vague output. Winning teams give agents:
+- Clear success criteria (what done looks like)
+- Hard constraints (what it cannot do)
+- Explicit priorities (what to do when stuck)
+- Recovery protocols (what to do when things break)
+
+This is software architecture. Not prompt engineering.
+
+---
+
+3/ The measurement problem kills most agentic projects.
+
+You can't improve what you don't measure. Most teams deploy an agent and hope it's doing well.
+
+Winning teams instrument everything: task success rate, retry counts, output quality scores, session-over-session deltas. The agent is a system. Treat it like one.
+
+---
+
+4/ Human-in-the-loop is not the same as human-reviewing-everything.
+
+The goal is autonomous operation with exception handling. Not constant oversight.
+
+Design for: "Agent runs until it hits a decision it can't make alone, then escalates." Everything else should be automated.
+
+---
+
+5/ The hardest part is knowing when to trust the agent.
+
+Over-supervise = you negated the value of automation.
+Under-supervise = you get compounding errors nobody catches.
+
+The right balance: audit outputs randomly, monitor for anomalies, review on milestones. Trust the system, not every individual output.
+
+---
+
+Agents in production is not a future bet. It's the present. The question is whether you're building the scaffolding now or scrambling to catch up in 2027.

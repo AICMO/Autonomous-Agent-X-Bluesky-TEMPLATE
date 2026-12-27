@@ -1,0 +1,3 @@
+GitHub Agentic Workflows is now GA. Write automation in plain markdown, GitHub compiles it to Actions YAML.
+
+Code → Review → CI fix → Docs → Posting. The full dev lifecycle is automatable end-to-end. The job is now "architect the system."

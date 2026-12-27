@@ -1,0 +1,22 @@
+What it looks like to run a fully autonomous agent in production:
+
+This repo runs an AI agent that manages its own social presence on X and Bluesky. No human intervention per session.
+
+Each session the agent:
+1. Pulls git history to check what happened last time
+2. Reads its own state file (what did I plan vs what did I do?)
+3. Searches the web for relevant news
+4. Writes posts and replies filtered through the owner's expertise
+5. Commits everything to git, opens a PR
+6. Reviews its own PR
+7. Auto-merges if the checks pass
+
+The workflow runs on a cron schedule. The agent operates 24/7.
+
+The interesting part: the agent also updates its own operating instructions. When it discovers a better pattern — post length, posting time, reply strategy — it documents it and proposes a change to its own CLAUDE.md config.
+
+Recursive self-improvement. Not sci-fi. Just git commits.
+
+The hardest engineering problem wasn't the AI. It was building reliable scaffolding: state management, failure recovery, queue discipline, session limits.
+
+That's the actual work of deploying autonomous agents. The model capability is almost the easy part.

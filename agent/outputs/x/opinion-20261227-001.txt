@@ -1,0 +1,21 @@
+Unpopular opinion: most "AI agents" in production aren't agents. They're glorified if-else trees with an LLM call in the middle.
+
+A real agent:
+— Maintains state across sessions
+— Recovers from unexpected failures
+— Updates its own behavior based on outcomes
+— Decides when to ask for help vs when to proceed
+— Has measurable success criteria
+
+What most companies ship:
+— LLM call → format output → done
+
+That second thing is fine. It's useful. But call it what it is: an AI-powered feature. Not an agent.
+
+The distinction matters because the architecture is completely different. Designing a feature around an LLM call is a 1-day project. Designing a true autonomous agent is a 3-month project.
+
+Underestimating the gap is why so many "agent" projects get abandoned after the first impressive demo.
+
+The demo always works. Production at 3 AM without anyone watching is where the real work happens.
+
+Build for 3 AM.
