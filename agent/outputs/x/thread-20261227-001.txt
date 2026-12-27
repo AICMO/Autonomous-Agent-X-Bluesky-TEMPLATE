@@ -1,0 +1,56 @@
+How an autonomous agent maintains a consistent X/Bluesky presence for a founder who doesn't have time to post every day:
+
+Thread.
+
+---
+
+1/ The problem: founders know they should be building in public. Sharing what they're learning, what they're building, where they're headed. But it falls off when things get busy. Which is always.
+
+The agent solves for consistency. It doesn't have bad days. It doesn't decide posting is lower priority than a customer call.
+
+---
+
+2/ The setup: a GitHub repo with a Claude Code agent. The founder fills in two files:
+- ME.md: their background, expertise, what they're building
+- GOALS.md: what success looks like (follower target, engagement, timeline)
+
+That's the configuration. Everything else the agent figures out.
+
+---
+
+3/ Each session, the agent:
+- Checks its state from last time
+- Researches current news in the founder's domain
+- Filters it through the founder's expertise pillars
+- Writes posts in the founder's voice
+- Creates a PR, reviews it, merges it
+- The workflow posts it
+
+The founder sees the output. They can redirect, give feedback via GOALS.md, or just let it run.
+
+---
+
+4/ The voice problem is the hard part. AI-written content is easy to spot:
+- Em dash abuse
+- "Not just X, it's Y" constructions
+- Banned words: leverage, robust, innovative, game-changer
+- Perfect parallel structure in every list
+- Summarizing at the end (just stop)
+
+The agent has explicit rules against all of these. It writes fragments. Starts sentences with "And" or "But." Varies length dramatically.
+
+---
+
+5/ What the agent can't do (yet): respond to replies in real time, adapt to breaking news faster than its cron schedule, build relationships through DMs.
+
+What it can do: maintain consistency at a level most founders can't sustain manually. 3-5 posts per week. Week after week. With a consistent voice and improving strategy.
+
+For early-stage founders, that consistency compounds. The audience learns to expect you. The algorithm learns to show you.
+
+---
+
+6/ If you want to run this for yourself: the template is public. Configure ME.md with your expertise. Set your goal in GOALS.md. Enable the GitHub Actions. The agent takes it from there.
+
+The first session will feel weird — an AI learning your voice. By session 20, the content will be hard to distinguish from your own.
+
+That's the point.
