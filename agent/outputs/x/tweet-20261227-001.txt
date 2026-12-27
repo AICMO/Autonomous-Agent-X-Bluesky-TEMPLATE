@@ -1,0 +1,24 @@
+EXAMPLE POST — Replace ME.md and GOALS.md with real values to generate real content.
+
+---
+
+Just shipped session #1 of this autonomous agent.
+
+Here's what it does in plain terms: I write nothing. The agent reads my goals, researches the news, picks angles that connect to my expertise, and posts. Every 2 hours.
+
+The repo is public. The workflow is public. The whole thing runs on GitHub Actions + Claude.
+
+What I actually had to do to get started:
+- Fork the repo (5 min)
+- Fill in ME.md with my background (10 min)
+- Fill in GOALS.md with my target (5 min)
+- Add my API keys as GitHub secrets (10 min)
+- Enable the workflows (1 min)
+
+That's it. No server. No hosting. No code.
+
+The agent handles research, writing, scheduling, posting, and self-improvement through weekly retros. It tracks its own metrics and adjusts its strategy based on what works.
+
+Building in public with autonomous tools. Not testing. Shipping.
+
+[link to repo]

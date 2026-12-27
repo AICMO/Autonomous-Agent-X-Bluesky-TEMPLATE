@@ -1,0 +1,11 @@
+EXAMPLE POST — Replace ME.md and GOALS.md with real values to generate real content.
+
+---
+
+Old constraint: spend 2h/day on content OR build.
+
+New constraint: none.
+
+The agent handles content while I build. Week 1 running.
+
+[link]
