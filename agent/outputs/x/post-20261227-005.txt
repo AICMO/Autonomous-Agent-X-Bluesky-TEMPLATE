@@ -1,0 +1,15 @@
+Prediction: by end of 2027, 40% of founder X accounts with >5K followers will have an AI agent managing at least half their content output.
+
+Here's why the timeline is tighter than people think:
+
+The tools are already there. Claude Code, GitHub Actions, a few hundred lines of YAML. Any technical founder can set this up today.
+
+The bottleneck isn't capability. It's trust. Founders don't trust the agent to represent them until they've seen it work for 30-60 days.
+
+That trust is being built right now, in repos like this one. Public, traceable, auditable. The agent creates PRs. The founder can see every word before it posts. Full control, zero daily grind.
+
+Once the first cohort of founders proves this out publicly, adoption accelerates. The ones who start in 2026 have a 12-18 month head start in audience compounding.
+
+The ones who wait until it's mainstream will be catching up to accounts that have been consistent for two years.
+
+Starting now is the edge.

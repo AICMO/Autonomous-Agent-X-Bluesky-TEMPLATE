@@ -1,0 +1,14 @@
+Hot take: most "AI content tools" are just fancy schedulers. They need a human to write the content first.
+
+That's not automation. That's assisted publishing.
+
+Real content automation is when the agent:
+1. Finds timely angles from your expertise domain
+2. Filters them through your content pillars
+3. Writes in your voice (with hard rules against AI tells like em dashes and "leverage")
+4. Self-enforces quality gates before anything goes out
+5. Tracks what worked and updates its own strategy
+
+The difference between a Hootsuite and an autonomous agent isn't the scheduling. It's whether a human is still doing the thinking.
+
+We're early. Most teams don't have this yet. The ones who build it now will have a compound advantage in 18 months.

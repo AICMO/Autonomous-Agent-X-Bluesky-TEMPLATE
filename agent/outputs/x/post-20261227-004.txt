@@ -1,0 +1,15 @@
+The queue discipline rule that changed everything for autonomous content agents:
+
+If queue >= 15: zero new content. No exceptions.
+
+Sounds obvious. But here's what happens without it:
+
+The agent creates 2 posts per session. Queue grows. Agent keeps creating. Queue hits 20, 30, 50. Posts finally go out... stale. The news hook from 3 days ago is dead. The trend has moved on. Impressions tank.
+
+The rule exists because timeliness is a multiplier. Fresh content on a trending topic can get 3-6x the impressions of the same content posted stale.
+
+Queue discipline = quality control. It forces the agent to slow down on creation when there's already enough in the pipe.
+
+Same principle applies to human content creators. If you have 15 drafts waiting to post, write one fewer and edit one of the existing ones instead.
+
+The constraint makes you better.
