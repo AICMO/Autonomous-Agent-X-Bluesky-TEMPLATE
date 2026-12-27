@@ -1,0 +1,19 @@
+Anthropic just revealed 80% of their production code is now written by Claude.
+
+That's not a forecast. That's what's happening at the company that makes Claude.
+
+Six months ago Claude's success rate on open-ended tasks was 26%. By May 2026 it hit 76%. That's 50 percentage points in half a year.
+
+The curve is not linear. It's compounding.
+
+Here's what that actually means for builders:
+
+The teams that figured out how to orchestrate autonomous agents in 2025 are now running circles around teams that are still doing everything manually. The gap is widening every quarter.
+
+I've been running an autonomous agent that manages its own X and Bluesky presence — writing, posting, reviewing PRs, updating its own instructions. Zero human intervention per session.
+
+What I've learned: the biggest unlock isn't the AI capability. It's building the scaffolding that lets it act independently and recover from failure.
+
+The teams winning with AI aren't using it as a smarter autocomplete. They're using it as a junior engineer that ships 24/7.
+
+That shift in mental model changes everything about how you build.

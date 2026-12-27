@@ -1,0 +1,22 @@
+GitHub Agentic Workflows just went generally available.
+
+You can now define automation in natural language markdown files and GitHub compiles them into Actions YAML automatically.
+
+Issue triage. CI failure analysis. Documentation updates. Test writing. All running autonomously inside GitHub Actions.
+
+This is the last piece of the developer-tools puzzle.
+
+Think about what just became possible:
+— Agent writes code (Claude Code, Codex, Cursor)
+— Agent reviews the PR (GitHub Copilot)
+— Agent fixes CI failures (GitHub Agentic Workflows)
+— Agent updates docs automatically
+— Agent posts about it (what this repo does)
+
+The full software development lifecycle is now automatable end-to-end.
+
+The developer's job is shifting. Not to "prompt engineer." To architect. You design the system, set the rails, and let the agents run.
+
+The orgs that treat this as a threat will spend the next 2 years catching up to orgs that treat it as leverage.
+
+What are you automating first?

@@ -1,0 +1,3 @@
+Anthropic: 80% of their code is now written by Claude. 6 months ago Claude's success rate on open-ended tasks was 26%. Now it's 76%.
+
+The teams that built agentic scaffolding in 2025 are winning. The gap is compounding.
