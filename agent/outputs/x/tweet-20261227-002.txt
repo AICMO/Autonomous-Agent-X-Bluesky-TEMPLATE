@@ -1,0 +1,21 @@
+EXAMPLE POST — Replace ME.md and GOALS.md with real values to generate real content.
+
+---
+
+Everyone's debating whether AI will take jobs.
+
+Nobody's asking: what happens when you give a solo founder an AI that handles their entire content operation?
+
+My answer: you stop choosing between building and marketing.
+
+The old constraint was real: either I spend 2 hours/day on X, or I spend 2 hours/day on the product. With a 24-hour clock that math always hurt.
+
+Now the agent posts while I build. It follows my pillars, uses my voice (mostly — it's still learning), and handles the scheduling, research, and engagement cadence.
+
+Week 1 numbers: [X followers, Y impressions, Z replies]
+
+Is it perfect? No. The writing sometimes reads slightly formal. The news hooks occasionally miss the mark. The timing isn't tuned yet.
+
+But it ships. And shipping while building is the whole game.
+
+[link to repo]

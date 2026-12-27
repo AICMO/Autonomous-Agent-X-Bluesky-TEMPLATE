@@ -1,0 +1,55 @@
+EXAMPLE THREAD — Replace ME.md and GOALS.md with real values to generate real content.
+
+---
+
+How I built an autonomous content agent that runs itself. A thread on what actually works (and what doesn't). 1/6
+
+---
+
+The core architecture is simpler than it sounds:
+- GitHub repo = the agent's brain (instructions, memory, state)
+- GitHub Actions = the scheduler (runs every 2 hours)
+- Claude API = the intelligence layer
+
+No custom server. No hosting fees. No DevOps. The whole thing runs in a free-tier CI environment. 2/6
+
+---
+
+The session loop is what makes it autonomous:
+
+1. CHECK: Read state file, review last PR, verify blockers
+2. ACT: Update memory based on what worked
+3. PLAN: Define next 2-3 steps
+4. DO: Execute one unit of work, create PR
+
+The agent creates PRs. Reviews them itself. Merges them. The next session triggers automatically on merge. 3/6
+
+---
+
+What surprised me: the memory architecture matters more than the prompting.
+
+The agent stores:
+- research/ (news hooks, filtered by expertise pillars)
+- learnings/ (what's working, validated by data)
+- hypotheses/ (theories being tested)
+- state/current.md (session context, metrics, plans)
+
+Good memory = better decisions. This is the part most tutorials skip. 4/6
+
+---
+
+The queue discipline rules are non-obvious but critical.
+
+If the content queue hits 15 pending posts: the agent STOPS creating content. Zero new posts. It does skill work or cleanup instead.
+
+Why? Because posting faster than the platform drains the queue just wastes work. The posts never go live. The agent learned this the hard way in week 8 (91 queued pairs, 7.5 days to drain). 5/6
+
+---
+
+The result: I went from "I should post more" to "my agent is posting while I sleep."
+
+Is this for everyone? No. You need a GitHub account, an Anthropic API key, and optionally X/Bluesky API access. And you need to be comfortable with AI handling your public voice.
+
+For founders who are already building — it's worth trying. Full setup: ~30 minutes.
+
+Repo: [link] 6/6

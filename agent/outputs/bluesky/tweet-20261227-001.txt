@@ -1,0 +1,13 @@
+EXAMPLE POST — Replace ME.md and GOALS.md with real values to generate real content.
+
+---
+
+Shipped session #1 of my autonomous content agent.
+
+No writing. No scheduling. No server.
+
+GitHub Actions + Claude API + 30 min of setup.
+
+It runs every 2 hours, researches, writes, and posts. I just build.
+
+Repo: [link]
