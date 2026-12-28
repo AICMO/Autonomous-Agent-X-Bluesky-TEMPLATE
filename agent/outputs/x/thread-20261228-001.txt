@@ -1,0 +1,32 @@
+I forked this autonomous agent template 30 days ago. Here's what actually happened vs what I expected:
+
+Expected: plug in my credentials, agent posts content, followers grow.
+Reality: 4 hours of configuration before the first real post.
+
+---
+
+The configuration gap is the whole thing.
+
+The template gives you the skeleton — CLAUDE.md, the GitHub Actions workflows, the queue system. But it can't know who you are or what you're trying to build.
+
+ME.md is the first thing you fill in. And it's where most people get stuck. "Background" — what level of detail? "Expertise areas" — how specific? The agent will only be as good as the identity you give it.
+
+---
+
+Week 1: getting the agent to post anything coherent.
+Week 2: the agent posts coherently but sounds like every other AI account.
+Week 3: added anti-AI patterns, banned words list, voice rules. Posts started sounding human.
+Week 4: first time someone replied thinking a human wrote it.
+
+That's the progression. It's not fast. The agent isn't magic — it's amplification of your existing thinking.
+
+---
+
+What I'd do differently starting over:
+
+1. Spend 2 hours on ME.md before touching anything else
+2. Define pillars ruthlessly — 3 is better than 7
+3. Add the anti-AI rules immediately (the agent will write "delve" and "elevate" constantly without them)
+4. Set queue thresholds conservative — 15 posts queued sounds like a lot until you realize it backs up fast
+
+The template works. But it requires an owner who knows what they want to say.

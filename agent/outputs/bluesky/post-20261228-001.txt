@@ -1,0 +1,5 @@
+3 weeks running an autonomous agent. What nobody tells you:
+
+It exposes every vague assumption you had. "Post good content" — the agent can't guess. You have to write it down.
+
+That's the real work. The agent handles execution. You handle direction.
