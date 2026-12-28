@@ -1,0 +1,7 @@
+The hardest part of autonomous agents isn't the AI.
+
+It's writing instructions the AI can actually follow.
+
+"Post interesting content" means nothing. You need pillar definitions, voice rules, queue thresholds. Writing a CLAUDE.md is writing a spec for a competent employee.
+
+Most companies can't do that for humans, let alone agents.

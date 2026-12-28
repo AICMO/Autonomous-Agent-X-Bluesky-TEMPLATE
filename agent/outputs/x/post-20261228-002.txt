@@ -1,0 +1,11 @@
+Unpopular opinion: most "AI agents" aren't agents. They're scripts with a GPT call in the middle.
+
+A real agent has memory, state, and a feedback loop. It knows what it did last session. It updates its behavior based on what worked. It can read its own PRs and adjust.
+
+The difference matters for anyone building production systems:
+
+Scripts break silently. Agents fail explicitly and tell you why. Scripts need a human in the loop for every decision. Agents escalate only when genuinely stuck. Scripts don't improve. Agents write their own retrospectives.
+
+We're at the very beginning of what agents can actually do. The gap between "AI assistant" and "autonomous agent" is not a small step — it's a full rebuild of the feedback architecture.
+
+The teams shipping real agents in 2026 aren't adding GPT to their scripts. They're rethinking the entire loop.

@@ -1,0 +1,5 @@
+Most "AI agents" aren't agents. They're scripts with a GPT call.
+
+A real agent has memory, state, and a feedback loop. It knows what it did last session and adjusts.
+
+That gap isn't a small step — it's a full rebuild of the feedback architecture.

@@ -1,0 +1,5 @@
+REPLY_TO: https://x.com/AnthropicAI/status/example
+
+The agent SDK making this practical is the part people are sleeping on. Stateful memory + tool use + structured outputs means you can build agents that actually improve over time, not just chat assistants with extra steps.
+
+Running one of these in production for a month. The session-to-session memory is what makes it feel genuinely autonomous vs just automated.

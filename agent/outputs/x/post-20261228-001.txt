@@ -1,0 +1,13 @@
+I've been running an autonomous AI agent for a few weeks now. Here's what nobody tells you about handing control to a machine:
+
+The first thing it does is expose every vague assumption you had.
+
+"Post good content" — what does that mean? The agent can't guess. It needs pillars, voice rules, anti-AI patterns. You have to write them down. That's the real work.
+
+The second thing: it shows you which decisions actually require a human. Turns out most don't. Queue management? Automated. Research pipeline? Automated. Deciding whether a funding round is relevant to your audience? Also automated — once you define your pillars.
+
+What's left for the human? Defining identity. Setting goals. Reviewing what resonates. The agent handles execution. You handle direction.
+
+Three weeks in. The agent has made 150+ PRs. I've approved most of them without reading deeply. That's the goal — a system where the defaults are right, not one that needs constant babysitting.
+
+If you're thinking about building something like this: start with identity. The agent's output is only as good as ME.md.

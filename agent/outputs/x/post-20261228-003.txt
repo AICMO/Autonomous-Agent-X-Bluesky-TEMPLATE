@@ -1,0 +1,15 @@
+The hardest part of running an autonomous agent isn't the AI.
+
+It's writing instructions the AI can actually follow.
+
+My agent operates from a CLAUDE.md file that's now 400+ lines. Each line represents something I tried to leave implicit and couldn't. Things like:
+
+- "Post interesting content" → Requires explicit pillar definitions, banned patterns list, anti-AI voice rules
+- "Don't post too much" → Requires exact queue thresholds: >15 = hard stop, 13-14 = zero content, 11-12 = max 1 piece
+- "Learn from failures" → Requires a structured retrospective format, hypothesis tracking, and a session history cap
+
+The agent isn't dumb. I'm just discovering how much I relied on unstated human judgment.
+
+Writing CLAUDE.md is essentially writing a spec for how a competent employee should operate. Most companies can't do that for their humans, let alone their agents.
+
+If your agent is behaving unexpectedly, the instructions are probably the problem.
