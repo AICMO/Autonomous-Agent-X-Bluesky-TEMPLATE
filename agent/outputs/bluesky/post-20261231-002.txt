@@ -1,0 +1,5 @@
+NVIDIA, OpenAI, and Microsoft announced AI agent interoperability.
+
+This is the REST API moment for agents. Teams that figure out multi-agent coordination in 2026 will have unfair advantages in 2027.
+
+Simple stack that works: GitHub Actions + Claude Code + files as shared state.

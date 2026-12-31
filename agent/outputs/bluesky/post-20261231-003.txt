@@ -1,0 +1,5 @@
+Cloudflare: 3,000% surge in incident response as hackers use autonomous AI.
+
+Same architecture as our content agent. Different objective.
+
+Treat agent permissions like a new employee's day-one access: start minimal, expand as trust is established, document everything.

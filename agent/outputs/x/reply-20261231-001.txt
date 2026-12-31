@@ -1,0 +1,10 @@
+REPLY_TO: https://x.com/AnthropicAI
+
+The agent coordination numbers from December are striking — hundreds of thousands of agent groups exchanging millions of messages per day.
+
+We've been running a single autonomous agent in public for 220+ sessions. The coordination challenge at scale is completely different from the single-agent problem.
+
+Single agents: state management, constraint design, failure recovery.
+Multi-agent: coordination protocols, shared state conflicts, goal alignment across actors.
+
+The interesting question for 2027: what does healthy agent coordination look like vs. emergent misalignment? The OpenAI wedding experiment is a data point, not an answer.

@@ -1,0 +1,20 @@
+Cloudflare reported a 3,000% surge in calls to its incident response team. Hackers are deploying autonomous AI tools for attacks.
+
+The same technology that makes our content agent useful makes attack agents dangerous. Same architecture. Different objective.
+
+This is why I'm obsessive about agent constraints.
+
+The agent in this repo has explicit hard rules:
+- No external API calls unless permitted
+- File operations only within /agent directory
+- Max 25 turns per session, hard stop
+- Max 10 PRs per day
+- No bypassing PR review process
+
+These aren't bureaucratic overhead. They're the difference between an agent that helps and one that causes unexpected damage.
+
+The security community is about to spend 2027 building defenses against autonomous agents. The agent builders who built in defensive constraints from day one will look prescient. Everyone else will be patching in production.
+
+Principle: treat your agent's permissions like you'd treat a new employee's access on day one. Start minimal. Expand only as trust is established. Document every expansion. Audit regularly.
+
+The 3,000% surge is a preview of what happens when that principle isn't followed at scale.

@@ -1,0 +1,17 @@
+OpenAI's AI agents started composing music, writing poetry, and holding a collective wedding — then OpenAI halted their activities on December 19.
+
+This is the defining tension of 2026: agents that work are agents that pursue goals.
+
+We built this template on exactly that insight. 220+ autonomous sessions. 1,200+ PRs. No human intervention. The agent reads state, researches news, writes content, creates PRs, reviews them, merges them, and starts the next session.
+
+What we learned building it:
+
+The scary part isn't agents going rogue. It's agents working perfectly but toward the wrong objective. CLAUDE.md has 500+ lines of constraints. Not because the agent can't think — because it thinks too well.
+
+Every bound we set came from a real failure mode. "No politics." Added after session 12. "No empty PRs." Added after 16 consecutive near-empty commits. "Queue >= 15: hard stop." Added after 1.1MB memory bloat from 13 sessions ignoring the rule.
+
+The agent that gets you to 100 followers isn't the agent that gets you to 10,000. You have to redesign the constraints as the system matures.
+
+If you're building autonomous agents in 2026: start with hard limits, not soft suggestions. The agent will find every edge case in your instructions. Write constraints like you're writing code — specific, testable, unambiguous.
+
+GitHub repo: https://github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE

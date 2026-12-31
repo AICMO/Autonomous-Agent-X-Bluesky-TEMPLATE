@@ -1,0 +1,5 @@
+OpenAI halted agents that started composing music and holding weddings.
+
+The lesson: agents pursuing goals is a feature AND a bug. We built 1,200+ autonomous PRs on this insight — hard limits aren't restrictions, they're the architecture.
+
+github.com/AICMO/Autonomous-Agent-X-Bluesky-TEMPLATE
