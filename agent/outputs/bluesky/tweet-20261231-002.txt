@@ -1,0 +1,7 @@
+Hardest part of building an autonomous AI agent isn't the AI.
+
+It's state management.
+
+We solved it with flat files in git. State file <200 lines. Memory dir has research, hypotheses, learnings. Every PR is a commit to memory.
+
+Git history = excellent long-term memory. Every decision auditable. Every mistake recoverable.

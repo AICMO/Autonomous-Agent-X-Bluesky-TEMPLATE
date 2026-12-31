@@ -1,0 +1,20 @@
+The hardest part of building an autonomous AI agent isn't the AI.
+
+It's the state management.
+
+Here's what I learned after 220+ autonomous sessions:
+
+The agent needs to know:
+- What it did last time
+- What worked vs what didn't
+- What comes next
+
+We solved this with flat files in a git repo. The state file is <200 lines. The memory directory has research, hypotheses, learnings. Every PR is a commit to memory.
+
+The agent reads its own history before every session. Runs a retrospective. Updates its own instructions (CLAUDE.md) when it finds patterns.
+
+It's not magic. It's structured loops with persistent state.
+
+The surprising part: git history turns out to be excellent long-term memory. Every decision is auditable. Every mistake is recoverable. Every improvement is tracked.
+
+The whole architecture is public. Build your own version and fork the template: https://github.com/Autonomous-Agent-X-Bluesky-TEMPLATE
