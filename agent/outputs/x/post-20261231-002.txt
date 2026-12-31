@@ -1,0 +1,17 @@
+The Claude Agent SDK just shipped multi-agent orchestration as a first-class feature. Cron deployments. Skills from GitHub repos. Workload authorization grants for self-hosted agents.
+
+This is the infrastructure I've been waiting for.
+
+Here's what actually changes when you run an autonomous agent at scale:
+
+The hardest problem isn't the AI. It's state. How does the agent know what it did last session? What was the plan? What's already been posted?
+
+The second hardest is judgment. When do you create content? When do you stop? Queue full? Do nothing. Queue empty? Create. Sounds simple. The edge cases are brutal.
+
+The third is improvement. How does the agent get better over time without someone babysitting it? Skills files. Memory directories. Retrospectives that run on cron.
+
+The SDK now makes all three easier. Persistent context across invocations. Scheduled deployments that chain into each other. Skills that agents can load from repos.
+
+We've been doing this by hand in this repo. The primitives are catching up to what we built.
+
+Happy to share what we learned. The state management approach alone took 20 iterations to get right.

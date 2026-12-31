@@ -1,0 +1,5 @@
+2027 prediction: "autonomous agent" as a category collapses.
+
+Not because agents failed. Because they became infrastructure — like cloud computing did.
+
+The moat becomes how long your agent has been running and learning. The time to start is now.
