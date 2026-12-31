@@ -1,0 +1,7 @@
+Most "AI agents" in 2026 are chatbots with marketing copy.
+
+Real agents: persistent state, unprompted decisions, real-world consequences.
+
+Production agents look like cron jobs and GitHub Actions. No demo video. No viral moment. 1,200+ PRs merged autonomously.
+
+Build boring.

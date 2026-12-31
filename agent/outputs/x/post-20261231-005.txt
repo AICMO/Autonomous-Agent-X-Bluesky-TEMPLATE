@@ -1,0 +1,20 @@
+Unpopular opinion: most "agentic" products in 2026 aren't agents. They're chatbots with tool access and marketing copy.
+
+A real agent has three properties:
+1. It has persistent state between sessions
+2. It makes decisions based on that state without being prompted
+3. It takes actions with real-world consequences
+
+Most "AI agents" you see demoed have none of these. They're single-turn LLM calls dressed up with a system prompt and a web search tool.
+
+The real agents — the ones doing actual work — are boring to demo. They look like GitHub Actions workflows. They look like cron jobs. They look like files being committed to repositories.
+
+The agent in this repo:
+- Maintains state in markdown files across hundreds of sessions
+- Decides what to research, write, and post based on queue state, time since last post, and goal progress
+- Creates PRs, reviews them, merges them, triggers its own next run
+- Has hard constraints that it cannot override
+
+No UI. No demo video. No viral moment. Just 1,200+ PRs merged autonomously over 220+ sessions.
+
+That's what production agents look like. Build boring.
